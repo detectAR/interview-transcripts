@@ -1,0 +1,224 @@
+0:00 - Axel
+Bueno, por formalidad primero necesito preguntarte que tengo la confirmación para grabar, Bueno, una pequeña introducción. Básicamente con lo que te comenté por Whatsapp es hacer una aplicación al que vos le puedas pasar imágenes de facturas, ya sea de AFIP o cualquier tipo, le vas a poder resolver cualquier tipo de factura y que una aplicación pueda entender el texto de la imagen y que eso después salga a un archivo con el que después puedas trabajar más fácilmente, sea Excel, sea CSV o el formato que necesites.
+
+1:03 - Entrevistado
+Sí.
+
+1:03 - Axel
+El motivo de esta entrevista principalmente es saber de una factura qué es lo que vos analizás, qué es lo que extraes de la factura para usarlo en tu laburo, en tu trabajo.
+
+1:17 - Entrevistado
+Sí.
+
+1:17 - Axel
+Y, bueno, saber qué otras funcionalidades o qué requerimientos necesitarías que tenga ¿Cómo para que te sea útil en el trabajo?
+
+1:28 - Entrevistado
+Lo más importante es que puedas sostener la fecha, el quit, la base imponible, los tributos que tenga adentro, puede ser el IVA, ingresos brutos, percepciones de IVA. Estaría bueno poder discriminar entre cada una de las percepciones de ingresos brutos. Y creo que eso es lo más importante de los datos que usamos nosotros, por lo menos, para armar las liquidaciones. O sea, fecha, quit, base imponible, IVA, percepciones de IVA e ingresos brutos.
+
+2:14 - Axel
+Yo ahora te devuelvo y te voy a mostrar unas imágenes como para ver que te sirvan como referencia. Pero bueno, ya te he contado esto como para tenerlo. Antes de empezar con eso, dos preguntas sencillitas, rápidas. La primera es, bueno, ¿con qué frecuencia trabajás con facturas en tu laburo?
+
+2:41 - Entrevistado
+Casi todos los días. Con mucha frecuencia, digamos. Yo básicamente hago liquidaciones mensuales que necesito cargar las facturas de compras, entonces es bastante ocurrente lo de carga de facturas. Perfecto.
+
+2:59 - Axel
+Y me imagino que eso influye mucho en tu rutina laboral.
+
+3:06 - Entrevistado
+Sí, sí. Es algo que te saca tiempo. Te saca tiempo bastante.
+
+3:14 - Axel
+Perfecto. Y de ese tiempo que trabajas con facturas, ¿con qué frecuencia tenés que pasarlas de papel a la computadora?
+
+3:27 - Entrevistado
+De los clientes que tenemos te diría que el 30-40%. Hay muchos que solamente tomamos las comprobantes de AFIP que ya se bajan en Excel. En más o menos, calculate un 40% que hay algunos que tenemos que agregar los comprobantes físicos que por ahí no aparecen en AFIP. Y hay algunos casos en los que por ahí en AFIP te aparece, por ejemplo, no sé, percepción de IVA, percepción de ingresos brutos, pero no te discrimina a qué jurisdicción son esas percepciones de ingresos brutos. En algunos casos puede pasar que en AFIP te dice que las percepciones son de IVA pero cuando vas a la factura física son de ingresos brutos o por ahí te aparece en AFIP te aparece como no grabado el concepto y en realidad son percepciones de IVA, ponele. O sea, te pueden pasar las tres opciones, que te aparezcan como no grabados en AFIP pero cuando vas a la factura son de IVA, ponele, o en AFIP te aparece que son de ingresos brutos y en realidad son de IVA o viceversa. No sé si se entendió.
+
+4:39 - Axel
+Sí, sí, sí. En la AFIP te aparece de una forma y cuando es al comprobante físico es al revés. Entonces tenés que recurrir al comprobante físico que es el que dice la información real.
+
+4:52 - Entrevistado
+Sí, sí, tal cual.
+
+5:00 - Axel
+Perfecto. Ahora sí te voy a mostrar unas imágenes de un par de facturas de ejemplo como para saber, bueno, en base a la imagen qué es lo que terminás Así que voy a compartir pantalla, pantalla 2, aquí.
+
+5:16 - Entrevistado
+Bien, voy a empezar la imagen acá. Bien, paso eso para acá. Esto me lo llevo para acá, para seguir rotando.
+
+5:34 - Axel
+No. Perfecto. Este es un ejemplo de una factura. Era una real que le edité los valores para que no importe de quién era. Entonces, base a esta imagen de la factura, preguntarte qué datos de lo que ves acá son los que terminás extrayendo para tu trabajo.
+
+6:00 - Entrevistado
+Los datos importantes son la fecha, el número de factura, El tipo de factura, si es factura A, factura C, nota de crédito. Te dije la fecha, el número de factura, el GWT y el número de la empresa. No sé si podés ir más para abajo. No sé si yo no estoy viendo el total de la pantalla, pero... Y toda la parte que son subtotales, que sería la base imponible, el subtotal, el IVA, las percepciones brutos de IVA y el total que debería matchear con el resto, con los subtotales.
+
+6:41 - Axel
+Perfecto.
+
+6:42 - Entrevistado
+Cuando me decís el quit del nombre de la empresa, me decís el vendedor, ¿no?
+
+6:52 - Axel
+Sí, exactamente. Perfecto. Genial. Buenísimo.
+
+6:54 - Entrevistado
+Con respecto al tema de los ítems, Nosotros sí cargamos el tema del ítem, pero en general... Puede ser que la factura tenga un solo concepto, o puede ser que sea, por ejemplo, nosotros tenemos un cliente que es una empresa que tiene despendios de comida, tenemos sus restaurantes, y por ahí vos en una factura tenés, qué sé yo, compra harina, polenta, que se yo, café, y nosotros lo mandamos a una cuenta que se llama almacén. Realmente me parece complicado detallar el concepto porque hay veces que la factura viene con un solo concepto, que es claro, pone, no sé, compró tal cosa. Pero hay veces que son un montón de ítems, entonces hacemos como una especie de resumen, o sea, ponemos un solo concepto. Ponemos un solo concepto que medio redonde todo lo que hay adentro de la factura.
+
+8:01 - Axel
+Compre realizada a tal persona, tal día y con eso...
+
+8:06 - Entrevistado
+Tal cual. Por ejemplo, en esta factura supongamos que haya harina, que haya aceite y otros conceptos parecidos, nosotros ponemos almacén. Ponemos algo que resuma un poco lo que hay adentro, pero si hay un solo concepto por ahí sí ponemos harina.
+
+8:25 - Axel
+Claro, perfecto. Después te voy a mostrar otra imagen que principalmente les gustaría destacar acá es el tema de las fechas de vencimiento, creo que esto es como una factura de servicios que cuenta con varias fechas de vencimiento y en ese caso no sé si ¿Ves como importante eso de remarcar si el total es uno u otro dependiendo de la fecha de vencimiento? ¿O recurres a la primera fecha?
+
+9:01 - Entrevistado
+No, la fecha de vencimiento en general es la fecha de vencimiento de pago. Nosotros esos datos no los usamos. La parte de vencimientos no los usamos. Ese número que aparece abajo de los 4.700, que es un poco más grande, deben ser intereses que te cobran por pagar tarde, ¿no? Sí, acá aparece un poco.
+
+9:30 - Axel
+Sí, el recargo este.
+
+9:32 - Entrevistado
+Claro, es un recargo de 5%, está bien. Nosotros eso la verdad es que no lo usamos. Usamos lo que dice la factura porque es lo que se utiliza para la liquidación de IVA y de ingresos brutos. Esos intereses no juegan ni a favor ni en contra de la liquidación de IVA o de ingresos brutos. Sí podría generar un cambio en lo que es el balance, se pueden tomar como intereses, pero no en lo que es el dato de la factura. Esos intereses están relacionados al pago y no a la factura.
+
+10:21 - Axel
+Perfecto.
+
+10:21 - Axel
+Lo que es más rutinario no afecta porque es algo en lo que te interesa es el total que me figura en la factura. Si hay otro trabajo como el balance, ahí sí hay que hacer un trabajo más específico de cuando se pagó. Está de acuerdo. Perfecto. Buenísimo. Con estos ejemplos. Ahora te voy a mostrar un prototipo de lo que estaba desarrollando estos meses.
+
+10:48 - Entrevistado
+Lo tengo por acá.
+
+10:50 - Axel
+Básicamente es una página web, por ahora, para hacerlo lo más rápido posible, en la que vos le juntás una imagen de una factura. Por ejemplo, voy a usar la primera que te mostré. La abro acá. Se demuestra así como una previsualización de la imagen como para que sepas bien qué imagen subiste.
+
+11:17 - Entrevistado
+Claro, está cargando esto.
+
+11:36 - Axel
+Esta es la previsualización de la imagen y con este botón, procesar, lo que va a hacer es escanear la imagen y poder sacar la información de la factura. Va a intentar leerlo y decirte, bueno, esto es el total, esto es el subtotal, etcétera, etcétera.
+
+12:04 - Axel
+Tarda un minuto, dos minutos. Sí, la idea es ir mejorando esto que sea lo más rápido posible y no tomar estos tiempos de demora. Y bueno, esto sería como un Excel que la verdad no sería la fórmula en que trabajarían ustedes, sino que lo único que hace es por cada palabra intenta definir qué es. Creo que para este caso lo que más nos va a servir es analizar cómo se ve la imagen, cómo lo interpretan en la imagen. Así que ahora voy a descargar esta imagen, me la guardo un segundo donde descargas y te muestro lo que hace esto bueno vas a ver por acá que a cada texto de la factura lo encasilla como en un cuadradito rojo y lo que y lo que intenta identificar es qué de toda esta información representa este texto para la factura. Entonces un ejemplo claro, por ejemplo, es el total que acá, bueno, tiene un texto en inglés, pero básicamente lo que lo identificó es como el valor total de la factura y con el texto que leyó, 707.436. Por ejemplo puede ser acá el precio unitario del ítem, esto identifica que es el precio unitario del ítem, que bueno también que eso es más para lo que me decías del almacén si fuera necesario, o por ejemplo acá que tenemos la fecha de la factura que detecta cuándo fue, el 26 de febrero del 25, pero bueno como es un prototipo muy inicial todavía tiene bastantes fallos, Por ejemplo, un caso muy obvio es acá en el subtotal, que si bien entiende que esto es como la etiqueta del subtotal, como el título, el contenido de la derecha, es el valor, lo identifica como el total de la factura. Sí, entonces como que aún, si bien algunas cosas ya puede identificarlas o entenderlas, está también pifiando en muchos otros casos, como por ejemplo que no pueden aparecer dos totales de una factura en una misma factura.
+
+14:27 - Entrevistado
+Pero bueno, esto sería más o menos como la idea de lo que intento hacer, ¿no?
+
+14:35 - Axel
+¿Puedo pasar la factura acá?
+
+14:37 - Entrevistado
+Claro, sí. Está bueno eso, sí. Y después con otra cosa lo pasás a Excel, supongo.
+
+14:45 - Axel
+Claro, acá te muestro. Este Excel no sería finalmente como lo usarían, pero te saca cada textito y te dice, bueno, esto creo que para mí es el total, esto para mí creo que es el quit de la empresa. A ver que lo corro de vuelta, exporto el CSV.
+
+15:17 - Axel
+Y bueno, los últimos dos son más de algo interno de lo que trabajo, lo que más importa para su trabajo sería esto de que saca el factura, saca el tipo de comprobante, saca el nombre porque decía nombre comercial. Acá con el punto de venta con el número de recibo.
+
+15:50 - Entrevistado
+Y bueno, esto es un identificador interno.
+
+15:53 - Axel
+La idea es que después pase a llamarse esto, por ejemplo, punto de venta y recibo de factura. O no sé, el total que habíamos visto antes. Acá, por ejemplo, que dice el total de la factura. Bueno, la idea es que esto después se convierta a total de factura y abajo el valor. Bueno, esto nada más para mostrarte un poco en lo que estoy trabajando y una idea de lo que estoy apuntando. Y bueno, en base a eso hacerte algunas preguntas sobre cómo sería útil para vos esta aplicación cuando ya sea algo más productivo y realmente no tenga tanta confusión al momento de seleccionar la información. Entonces, la primera pregunta para hacerte sería, ¿este tipo de aplicación lo utilizarías más en la compu o más en el celular? En la compu.
+
+16:54 - Entrevistado
+Yo trabajo casi todo con la compu.
+
+16:58 - Axel
+¿Preferirías que fuera página web o una aplicación de la compu o eso no tiene importancia?
+
+17:09 - Entrevistado
+No, me da lo mismo completamente. Perfecto.
+
+17:13 - Axel
+Después con respecto a digitalizarlas, porque como esto es de leer imágenes, cuando vos tenés que digitalizar una factura, tener la imagen de la factura, vos soles escanearla, soles sacarle una foto con el celular, o ya te las pasan digitalizadas.
+
+17:35 - Entrevistado
+El 100% de las veces me la mandan digitalizadas. ¿Y en ese caso te las pasan escaneadas?
+
+17:44 - Axel
+¿Te las pasan como en una foto que les sacaron?
+
+17:49 - Entrevistado
+En general mitad y mitad, te diría. Algunos clientes las mandan en foto por WhatsApp y otros las escanean más prolijas.
+
+18:01 - Axel
+Perfecto.
+
+18:02 - Axel
+Bien.
+
+18:02 - Axel
+Después, con respecto a cómo querés que escupa la información, vos con qué tipo de archivo trabajás o qué tipo de aplicación solés trabajar con esto.
+
+18:20 - Entrevistado
+Con Axel. Perfecto.
+
+18:21 - Axel
+Bien.
+
+18:22 - Axel
+Con Excel. Ok. Y bueno, ya algunas más como funcionalidades de la aplicación que tal vez te servirían. La primera sería, bueno, te sirve que subir varias imágenes a la vez y que esto te escupa un Excel con todo resumido. O bien, lo que sería más como subir una imagen y que eso te devuelva la información de una sola factura.
+
+18:48 - Entrevistado
+Y yo preferiría subir todas las imágenes y que me saque un Excel ya con todas las líneas, digamos, de facturas.
+
+18:55 - Axel
+Bien.
+
+18:56 - Axel
+Perfecto. Después, con respecto al tema de velocidad, o sea, respecto a cómo va a operar el sistema, priorizarías que sea lo más rápido posible, por más que pueda que tenga algunos fallos, pero responda rápido, o bien que sea lo más preciso, es decir, puede que le tome más tiempo, que te dé el Excel al final, pero va a buscar hacerlo más preciso a lo que aparece en la imagen.
+
+19:32 - Entrevistado
+No, que sea preciso. 100% que sea preciso.
+
+19:36 - Axel
+Eso es lo importante. Perfecto. Además de lo que te mostré de esta funcionalidad de subir la imagen, te la escanea y te pasa a un archivo con la información, ¿hay alguna otra funcionalidad que te serviría útil? Este tipo de aplicación?
+
+19:58 - Entrevistado
+Estoy pensando, pero no se me ocurre. Si lograra captar todos esos datos que te dije que me parecen importantes de una factura, creo que no. Creo que otra o algo más, no. Me parece que no.
+
+20:19 - Entrevistado
+No, estoy pensando, no sé si es como un paso más adelante, pero por ahí algo que te ligue un poco la información, las compras que vos bajás de AFIP con las compras que se generan. O sea, chequear de alguna manera si es que está o no el comprobante de AFIP o no dentro de las Cuando vos me pasas una imagen de una factura y yo la escaneo, al mismo tiempo ir a chequear con el sistema AFI a ver si esta información ya aparece digitalizada en su sistema. Imagino, cuando te largue el Excel, estaría bueno que te marque, pone que son 10 facturas que en algún lado te diga está en AFIP, está en AFIP, está no. Porque puede ser que esté cargada ya en AFIP o puede que no.
+
+21:34 - Axel
+Bien, si cada una de ellas está o no cargada en el sistema de AFIP. Perfecto.
+
+21:43 - Entrevistado
+Bueno, ok. Bien.
+
+21:45 - Axel
+Y bueno, para finalizar ya, nada, preguntarte si en base a lo que vimos, a lo que hablamos, hay algo que te interesaría agregar, algo que querías que sea relevante o importante mencionar. No, no, la verdad que no.
+
+22:09 - Entrevistado
+No, no. No tengo ninguna consulta, o sea, me gustaría ver el programa cuando termines. Siento que va a ser complicado el tema de que encuentres todos los formatos de facturas que hay, pero me parece que es re buena idea, la verdad.
+
+22:29 - Axel
+Sí, hago un día, estoy trabajando con algunos formatos, no todos, es cierto, pero bueno, intento buscar algo que generalice, que pueda conseguir todas las facturas. Y sé que también está el caso de los tics, Claro, eso es otro tema.
+
+22:45 - Entrevistado
+Pero no tengo ninguno para que pongas algo. Está perfecto. Primero agradecerte por la entrevista, por dedicarte unos minutos.
+
+22:57 - Axel
+La verdad que esto que me mencionabas me va a dar resultados muy importantes para lo que tengo que desarrollar y tener más claro que lo que buscan ustedes y qué les vendría a ser útil, al fin y al fin de cuentas, lo que busco que pueda ser utilizado para facilitar el laburo. Buenísimo, de nada. Así que bueno, dejo de compartir esto y corto la grabación.
+
+23:30 - Entrevistado
+Bueno, cualquier cosa que necesites otra charla o algo, avísame, no tengo Sí, sí, cualquier cosa que no sé, más adelante, si quiero empezar con los tickets Sí, sí, o si querés algún formato de factura, por ahí puedo buscar algunos para variar, no sé, no se me ocurre con qué te puedo ayudar, pero si me necesitas, avísame.
+
+23:52 - Axel
+Dale, dale. Bueno, muchísimas gracias.
+
+23:55 - Entrevistado
+No, de nada, Axel. Bueno, ¿algo más de la reunión que me querés decir o...?
+
+24:03 - Axel
+No, no, no, no. Eso sería todo. Buenísimo.
+
+24:06 - Entrevistado
+Bueno, que tengas un buen día.
+
+24:11 - Axel
+Dale, buen día.

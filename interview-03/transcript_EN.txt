@@ -1,0 +1,224 @@
+0:00 - Axel
+Well, for formality first I need to ask you that I have the confirmation to record, Well, a little introduction. Basically with what I told you on Whatsapp is to make an application to which you can pass invoice images, whether from AFIP or any type, you’ll be able to handle any type of invoice and that an application can understand the text of the image and that then comes out to a file with which you can later work more easily, whether Excel, whether CSV or the format you need.
+
+1:03 - Interviewee
+Yes.
+
+1:03 - Axel
+The reason for this interview mainly is to know from an invoice what it is that you analyze, what it is that you extract from the invoice to use it in your job, in your work.
+
+1:17 - Interviewee
+Yes.
+
+1:17 - Axel
+And, well, know what other functionalities or what requirements you would need it to have So that it is useful in your work?
+
+1:28 - Interviewee
+The most important thing is that you can get the date, the cuit, the taxable base, the taxes it has inside, it can be VAT, gross income, VAT withholdings. It would be good to be able to discriminate between each of the gross income withholdings. And I think that’s the most important of the data we use, at least, to make the filings. That is, date, cuit, taxable base, VAT, VAT withholdings and gross income withholdings.
+
+2:14 - Axel
+I’ll give it back to you now and I’m going to show you some images so you can use them as reference. But well, I already told you this so you have it. Before starting with that, two very simple, quick questions. The first is, well, how often do you work with invoices in your job?
+
+2:41 - Interviewee
+Almost every day. Very frequently, let’s say. I basically do monthly filings that I need to load the purchase invoices, so invoice loading happens quite often. Perfect.
+
+2:59 - Axel
+And I imagine that influences your work routine a lot.
+
+3:06 - Interviewee
+Yes, yes. It’s something that takes time. It takes quite a lot of time.
+
+3:14 - Axel
+Perfect. And of that time you work with invoices, how often do you have to transfer them from paper to the computer?
+
+3:27 - Interviewee
+Of the clients we have I’d say 30-40%. There are many that we only take the AFIP vouchers that are already downloaded in Excel. Roughly, calculate 40% that there are some that we have to add the physical vouchers that maybe don’t appear in AFIP. And there are some cases in which maybe in AFIP it appears, for example, I don’t know, VAT withholding, gross income withholding, but it doesn’t discriminate to which jurisdiction those gross income withholdings are. In some cases it can happen that in AFIP it tells you the withholdings are VAT but when you go to the physical invoice they are gross income or maybe in AFIP it appears as non-taxed the concept and actually they are VAT withholdings, say. That is, all three options can happen, that they appear as non-taxed in AFIP but when you go to the invoice they are VAT, say, or in AFIP it appears that they are gross income and actually they are VAT or vice versa. I don’t know if it was understood.
+
+4:39 - Axel
+Yes, yes, yes. In AFIP it appears one way and when it’s the physical voucher it’s the other way around. So you have to resort to the physical voucher which is the one that says the real information.
+
+4:52 - Interviewee
+Yes, yes, exactly.
+
+5:00 - Axel
+Perfect. Now yes I’m going to show you some images of a couple of example invoices so you know, well, based on the image what it is that you end up So I’m going to share screen, screen 2, here.
+
+5:16 - Interviewee
+Good, I’m going to start the image here. Good, I move this over here. I take this over here, to keep rotating.
+
+5:34 - Axel
+No. Perfect. This is an example of an invoice. It was a real one that I edited the values so it doesn’t matter whose it was. So, based on this invoice image, ask you what data from what you see here are the ones you end up extracting for your work.
+
+6:00 - Interviewee
+The important data are the date, the invoice number, The invoice type, if it’s invoice A, invoice C, credit note. I told you the date, the invoice number, the CUIT and the company number. I don’t know if you can go further down. I don’t know if I’m not seeing the whole screen, but… And the whole part that are subtotals, which would be the taxable base, the subtotal, the VAT, the gross VAT withholdings and the total that should match the rest, with the subtotals.
+
+6:41 - Axel
+Perfect.
+
+6:42 - Interviewee
+When you tell me the cuit of the company name, you mean the seller, right?
+
+6:52 - Axel
+Yes, exactly. Perfect. Great. Awesome.
+
+6:54 - Interviewee
+Regarding the items, We do load the item thing, but in general… It may be that the invoice has only one concept, or it may be, for example, we have a client that is a company that has food pantries, we have their restaurants, and maybe in an invoice you have, I don’t know, buy flour, polenta, whatever, coffee, and we send it to an account called warehouse. It really seems complicated to detail the concept because there are times when the invoice comes with only one concept, which is clear, it says, I don’t know, bought such thing. But there are times when there are a lot of items, so we do like a kind of summary, that is, we put only one concept. We put only one concept that kind of rounds up everything inside the invoice.
+
+8:01 - Axel
+Purchase made to such person, such day and with that…
+
+8:06 - Interviewee
+Exactly. For example, in this invoice suppose there is flour, there is oil and other similar concepts, we put warehouse. We put something that summarizes a bit what’s inside, but if there is only one concept maybe yes we put flour.
+
+8:25 - Axel
+Of course, perfect. Then I’m going to show you another image that mainly I would like to highlight here is the issue of due dates, I think this is like a service invoice that has several due dates and in that case I don’t know if Do you see as important that of marking if the total is one or the other depending on the due date? Or do you go to the first date?
+
+9:01 - Interviewee
+No, the due date in general is the payment due date. We don’t use those data. We don’t use the due dates part. That number that appears below the 4,700, which is a bit bigger, must be interest they charge you for paying late, right? Yes, here it appears a bit.
+
+9:30 - Axel
+Yes, this surcharge.
+
+9:32 - Interviewee
+Of course, it’s a 5% surcharge, fine. We really don’t use that. We use what the invoice says because that’s what is used for the VAT and gross income filing. Those interests don’t play either in favor or against the VAT or gross income filing. It could generate a change in what the balance sheet is, they can be taken as interest, but not in what the invoice data is. Those interests are related to the payment and not to the invoice.
+
+10:21 - Axel
+Perfect.
+
+10:21 - Axel
+What is more routine doesn’t affect because it’s something in which you are interested in the total that appears on the invoice. If there is another job like the balance sheet, there yes you have to do a more specific job of when it was paid. Agreed. Perfect. Awesome. With these examples. Now I’m going to show you a prototype of what I was developing these months.
+
+10:48 - Interviewee
+I have it here.
+
+10:50 - Axel
+Basically it’s a web page, for now, to do it as fast as possible, in which you upload an invoice image. For example, I’m going to use the first one I showed you. I open it here. It shows like a preview of the image so you know exactly what image you uploaded.
+
+11:17 - Interviewee
+Of course, this is loading.
+
+11:36 - Axel
+This is the image preview and with this button, process, what it will do is scan the image and be able to extract the invoice information. It will try to read it and tell you, well, this is the total, this is the subtotal, etc., etc.
+
+12:04 - Axel
+It takes a minute, two minutes. Yes, the idea is to improve this so that it is as fast as possible and doesn’t take these delay times. And well, this would be like an Excel that really wouldn’t be the way you would work, but the only thing it does is for each word it tries to define what it is. I think for this case what will serve us most is to analyze how the image looks, how they interpret it in the image. So now I’m going to download this image, I save it for a second where downloads and I show you what this does well you’ll see here that for each invoice text it boxes it in a little red box and what it tries to identify is what of all this information this text represents for the invoice. So a clear example, for example, is the total that here, well, it has text in English, but basically what it identified is like the total invoice value and with the text it read, 707,436. For example it can be here the item unit price, this identifies that it is the item unit price, which well also that is more for what you told me about the warehouse if it were necessary, or for example here we have the invoice date that detects when it was, February 26, 2025, but well since it’s a very early prototype it still has quite a few failures, For example, a very obvious case is here in the subtotal, that although it understands that this is like the subtotal label, like the title, the content on the right, is the value, it identifies it as the invoice total. Yes, so even though some things it can already identify or understand, it’s also missing in many other cases, like for example that two totals of an invoice cannot appear in the same invoice.
+
+14:27 - Interviewee
+But well, this would be more or less like the idea of what I’m trying to do, right?
+
+14:35 - Axel
+Can I pass the invoice here?
+
+14:37 - Interviewee
+Of course, yes. That’s good, yes. And then with something else you pass it to Excel, I suppose.
+
+14:45 - Axel
+Of course, here I show you. This Excel wouldn’t finally be how you would use it, but it takes out each little text and tells you, well, this I think for me is the total, this for me I think is the company cuit. Let’s run it again, export the CSV.
+
+15:17 - Axel
+And well, the last two are more of something internal of what I work, what matters most for your work would be this that it takes out invoice, takes out the voucher type, takes out the name because it said commercial name. Here with the point of sale with the receipt number.
+
+15:50 - Interviewee
+And well, this is an internal identifier.
+
+15:53 - Axel
+The idea is that later this becomes called, for example, point of sale and invoice receipt. Or I don’t know, the total we saw before. Here, for example, that says the invoice total. Well, the idea is that this then becomes invoice total and below the value. Well, this just to show you a bit what I’m working on and an idea of what I’m aiming for. And well, based on that ask you some questions about how this application would be useful for you when it’s already something more productive and really doesn’t have so much confusion when selecting the information. So, the first question to ask you would be, this type of application would you use it more on the computer or more on the cell phone? On the computer.
+
+16:54 - Interviewee
+I work almost everything on the computer.
+
+16:58 - Axel
+Would you prefer it to be a web page or a computer application or that doesn’t matter?
+
+17:09 - Interviewee
+No, it’s completely the same to me. Perfect.
+
+17:13 - Axel
+Then regarding digitizing them, because since this is about reading images, when you have to digitize an invoice, have the invoice image, do you usually scan it, do you usually take a photo with the cell phone, or they already pass them to you digitized.
+
+17:35 - Interviewee
+100% of the time they send it to me digitized. And in that case do they pass them scanned?
+
+17:44 - Axel
+Do they pass them like in a photo they took?
+
+17:49 - Interviewee
+In general half and half, I’d say. Some clients send them in photo by WhatsApp and others scan them neater.
+
+18:01 - Axel
+Perfect.
+
+18:02 - Axel
+Good.
+
+18:02 - Axel
+Then, regarding how you want it to output the information, what type of file do you work with or what type of application do you usually work with this.
+
+18:20 - Interviewee
+With Excel. Perfect.
+
+18:21 - Axel
+Good.
+
+18:22 - Axel
+With Excel. Ok. And well, already some more like application functionalities that maybe would be useful to you. The first would be, well, it’s useful to upload several images at once and that this outputs an Excel with everything summarized. Or well, what would be more like upload one image and that returns the information of only one invoice.
+
+18:48 - Interviewee
+And I would prefer to upload all the images and that it gives me an Excel already with all the invoice lines, say.
+
+18:55 - Axel
+Good.
+
+18:56 - Axel
+Perfect. Then, regarding the speed issue, that is, regarding how the system will operate, would you prioritize it to be as fast as possible, even if it may have some failures, but respond quickly, or well that it be as accurate as possible, that is, it may take longer, that it gives you the Excel at the end, but it will try to make it more accurate to what appears in the image.
+
+19:32 - Interviewee
+No, that it be accurate. 100% that it be accurate.
+
+19:36 - Axel
+That’s the important thing. Perfect. Besides what I showed you of this functionality of uploading the image, it scans it and passes it to a file with the information, is there any other functionality that would be useful to you? This type of application?
+
+19:58 - Interviewee
+I’m thinking, but nothing comes to mind. If it managed to capture all those data that I told you that seem important to me from an invoice, I think no. I think something else, no. I think no.
+
+20:19 - Interviewee
+No, I’m thinking, I don’t know if it’s like one step further, but maybe something that links a bit the information, the purchases you download from AFIP with the purchases that are generated. That is, check in some way if the AFIP voucher is or isn’t inside the When you pass me an invoice image and I scan it, at the same time go check with the AFIP system to see if this information already appears digitized in their system. I imagine, when it throws you the Excel, it would be good that it marks you, say that there are 10 invoices that somewhere tells you it’s in AFIP, it’s in AFIP, this one isn’t. Because it may be already loaded in AFIP or it may not.
+
+21:34 - Axel
+Good, if each of them is or isn’t loaded in the AFIP system. Perfect.
+
+21:43 - Interviewee
+Well, ok. Good.
+
+21:45 - Axel
+And well, to finish already, nothing, ask you if based on what we saw, what we talked about, there is something you would be interested in adding, something you wanted to be relevant or important to mention. No, no, really no.
+
+22:09 - Interviewee
+No, no. I have no questions, that is, I would like to see the program when you finish. I feel it’s going to be complicated the issue of finding all the invoice formats there are, but I think it’s a really good idea, really.
+
+22:29 - Axel
+Yes, one day, I’m working with some formats, not all, it’s true, but well, I try to find something that generalizes, that can get all the invoices. And I know there is also the case of tickets, Of course, that’s another issue.
+
+22:45 - Interviewee
+But I don’t have any for you to put something. It’s perfect. First thank you for the interview, for dedicating a few minutes.
+
+22:57 - Axel
+Really what you mentioned is going to give me very important results for what I have to develop and have clearer what you are looking for and what would be useful to you, in the end, what I’m looking for is that it can be used to make the job easier. Awesome, you’re welcome. So well, I stop sharing this and stop the recording.
+
+23:30 - Interviewee
+Well, anything you need another chat or something, let me know, I don’t have Yes, yes, anything I don’t know, later, if I want to start with the tickets Yes, yes, or if you want some invoice format, maybe I can look for some to vary, I don’t know, nothing comes to mind how I can help you, but if you need me, let me know.
+
+23:52 - Axel
+Go ahead, go ahead. Well, thank you very much.
+
+23:55 - Interviewee
+No, you’re welcome, Axel. Well, anything else from the meeting you want to tell me or…?
+
+24:03 - Axel
+No, no, no, no. That would be all. Awesome.
+
+24:06 - Interviewee
+Well, have a good day.
+
+24:11 - Axel
+Go ahead, good day.

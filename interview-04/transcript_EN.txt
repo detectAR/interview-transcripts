@@ -1,0 +1,323 @@
+0:00 - Axel
+Well, the reason for this interview was to ask you some questions about, well, analyzing an invoice. I’m going to show you a couple of invoice images. Ask you, well, what fields or what information you usually extract from them to be able to do your accounting jobs.
+
+0:50 - Axel
+And also, well, show you a little prototype I developed that, well, I think with that it will be understood a bit more what I’m aiming for and maybe I’ll have a better idea of what is wanted to achieve and well, maybe that way it can be better understood what I’m trying to develop, right?
+
+1:11 - Axel
+Well, as a little formality, they ask me to have the approval that this can be recorded.
+
+1:18 - Interviewee
+Yes, obviously. Yes, yes.
+
+1:20 - Axel
+Perfect. So, well, nothing, first start with some simple little questions. The first would be, well, how often do you work with invoices and how much does it affect your work?
+
+1:32 - Interviewee
+It’s regular, I mean, constantly, it’s something every day. Working in the tax area requires having that information yes or yes for the monthly filings, so yes, it’s a pretty important point. Perfect.
+
+1:51 - Axel
+And the other question would be, well, how often do you have to transfer this invoice information from physical to the computer?
+
+2:00 - Interviewee
+Well, nowadays I’m not in charge of that, but back when I started working, I did it and it was always at the beginning of the month, the first days of the month, right? Of the sworn declaration deadlines. I’d say between the 1st and the 10th of each month, depending on the sending or reception of the information by the client.
+
+2:29 - Axel
+Good. And this monthly?
+
+2:33 - Interviewee
+I mean, periodically every month? At the beginning of the month?
+
+2:36 - Axel
+Every month. Yes, exactly. Perfect. Well. So, with this, now yes I’m going to show you a couple of invoices.
+
+2:45 - Interviewee
+And nothing.
+
+2:46 - Axel
+recommend me what data are the ones you extract from those images to pass them to the system you use to work. So now I share screen. There it goes. I bring this over here. And well, the first one would be, well, this invoice. If you need me to zoom in a bit more, There it’s good. There it’s good. Well, this would be the first example. Nothing, tell me from this what information you need to obtain for your work.
+
+3:27 - Interviewee
+Good. First we have to check the voucher type, if it corresponds to an A or B or C invoice, in this case. Well, there are also MIPIME electronic invoices, which would be 201, 202 and 203. That, well, as it says there on the invoice, it details what it is. Then, the voucher number, the point of sale and the voucher number which would be the 8 digits. The issue date. Obviously, the cuit. In general, accounting systems already have it set when you save it. So, by default, it brings you the client’s business name. But, well, if it didn’t have it, I also need the business name. Then, it’s not something we upload, but yes we check or at least it’s a control we do, that it’s addressed to the person it corresponds to. For example, if I make an invoice to your mom, that the invoice is actually in your mom’s name, who will be the one receiving it. Then from there, The situation, if it’s registered or monotributista. That, well, that also gives you a clue when you see the voucher type. If it’s invoiced, you already know it’s a registered taxpayer. Then, well, there no more. Nothing more from that. Go down a bit more.
+
+4:58 - Axel
+Yes.
+
+4:59 - Interviewee
+And the little box below, what we see, the subtotal would be our net which is what is loaded in the accounting system. The VAT, well, in this case the invoice you show me has withholdings, so also the withholdings and in particular gross income, identify the jurisdiction, which in this case you show me says Buenos Aires, so it should be to Buenos Aires. If it had other taxes it’s also something that is loaded and all that has to add up to the total. The total is not something we enter, that we type, but the accounting system does the sum for you. Perfect. Perfect. OK.
+
+5:44 - Axel
+So, the total that appears in the image is only to check that what appears in the image is also what comes out in the accounting system. Yes. Yes.
+
+5:55 - Interviewee
+Well, at least in the cases I’ve worked with accounting systems, I never had to type it but it brings it below, already added.
+
+6:07 - Axel
+Perfect. Good. And I think there’s a bit more here, but well, I don’t know if this…
+
+6:16 - Interviewee
+Well, the CAE is to verify that the voucher is actually correct, that it corresponds, but it’s not something we have to load.
+
+6:28 - Axel
+Ok. Good. And the other one I’m going to show you is a service one, because although it has similar information, it handles the issue of several due dates. And there, nothing, ask you if you give any value to this due date thing or not.
+
+6:52 - Interviewee
+No, because that’s more informative. No, in the system at least it doesn’t ask you and for the filings it’s not something necessary either. What I didn’t mention to you also in the voucher you told me, the service one, is the description of it. A, OK.
+
+7:13 - Interviewee
+Here yes you have to obtain the information of the items.
+
+7:18 - Interviewee
+Yes. Yes, sometimes it happens that it comes like you show me broken down and yes, it’s necessary to take it into account. For example, there I also see that it says, how is it paid? There are some vouchers, some accounting systems, sorry, that yes ask you to enter the payment method, but for filing effects it’s not needed. It’s not necessary. Perfect. Good.
+
+7:51 - Axel
+Good, with this it already gives me a clear idea of what is relevant from an invoice and what has to be given more importance. And now what I’m going to show you is a demo of what I’ve been developing. It’s in a very early stage, but now I’m going to show you that it has several errors. But well, it’s already interpreting, so This I’m going to pass over here. And, well, basically what it is now is a very simple web page that the only thing the user has to do, I mean, the accountant, the one who does this accounting work, is upload the image. I’m going to upload one of the images I showed you. This is the first one.
+
+8:41 - Axel
+Now it will show a preview so that, well, it shows you that, to confirm that you uploaded the invoice you wanted and here a button so that the application that is in charge of interpreting it executes it. Just a moment.
+
+9:00 - Interviewee
+Good.
+
+9:00 - Axel
+This little table is something similar to what you will surely use as an Excel, only that, well, it’s not focused for accountant use, but more technical to identify where the information is.
+
+9:27 - Interviewee
+The one that maybe can be more useful to show you is this one, which is how the model finds the text in the image and how it predicts what each text refers to, if it’s a total, if it’s an item description, if it’s a cuit.
+
+9:48 - Axel
+Perfect. So, here I’m going to download the image.
+
+9:54 - Axel
+So, what the model does is try to find the text in the image. There are times when it fails, for example, here it doesn’t detect it. And then what I was telling you, that it tries to identify the information.
+
+10:13 - Axel
+For example, here it understood that this is the invoice total.
+
+10:19 - Interviewee
+Another example.
+
+10:20 - Axel
+is here, that it understood that it’s the cuit of the one buying, or the invoice issue date, the point of sale with the voucher number. They are some examples, but well, also since it’s in a very early stage, it also has its failures, like for example, here in the subtotal, for example, it understands that this is like the little label, say the little title, that says subtotal, but what it shows on the right it interprets as the invoice total. So, it’s weird because it’s identifying 2 things as the invoice total, when obviously the total is only 1. And, well, it’s something that because it’s in early stage. The system still needs to be improved. But, well, at least it’s already understanding what an invoice is and the information it has.
+
+11:18 - Interviewee
+Well, obviously this is not how it would be used.
+
+11:23 - Axel
+This is only to show you, well, how the model does it behind the scenes, what it tries to do. And here I’m going to show you that, well, this Excel it generates, that as I was telling you, it’s not something that would be used in its form, but to show you that the idea is to export it to a text file.
+
+11:48 - Axel
+Now I was going to ask you in what formats they are useful for your work.
+
+11:55 - Interviewee
+Mariela and my mom told me that for example it can be Excel or it can be CSV or well whatever each one needs for their work.
+
+12:08 - Axel
+Well then here what it shows is basically the words it detected in the image, like, well, the point of sale of the voucher number.
+
+12:19 - Axel
+And here it tells you what it infers in a more technical text, right?
+
+12:26 - Interviewee
+That you would return from point of sale and voucher number.
+
+12:30 - Axel
+Only, well, as internally the system interpreted it as that information. The idea, well, is that in the future actually, that you have up there a little title that tells you voucher type, issue date, total. Of course. And each row is all this information, but instead of being in the same row, it’s in each.
+
+12:59 - Interviewee
+OK. Good.
+
+13:01 - Axel
+So, well, based on this little demo I show you of what I’ve been developing, I have some questions here. So that I can understand how you would see the use of this application in your work.
+
+13:17 - Axel
+So, well, the first would be to ask you an application of this type, that you upload invoice images and it exports a file to you. Would you use it more as a mobile app? Would you use it more as a web page or a computer application?
+
+13:36 - Interviewee
+I think a web page.
+
+13:39 - Axel
+Then, as you told me, that they usually already pass it to you, but before, when you had to digitize the invoice from an image, or when you had to pass someone a photo of an invoice, did you usually do it with a scanner?
+
+14:06 - Axel+Interviewee
+Did you take a photo with the cell phone? Combination of both? Back then I scanned it.
+
+14:13 - Interviewee
+Today I think for ease I would take a photo with the cell phone, but yes, I could tell you a combination.
+
+14:21 - Axel
+A combination?
+
+14:22 - Interviewee
+Yes, sorry I made you write. No, no, it’s fine.
+
+14:27 - Axel
+A combination between scanner and cell phone.
+
+14:31 - Interviewee
+Yes.
+
+14:31 - Axel
+Good.
+
+14:32 - Axel
+Well, then, that’s a bit what we were talking about the output formats.
+
+14:40 - Interviewee
+What types of files do you usually work with to do accounting tasks? For uploading, you mean specifically, for example, I’m thinking a Cicore, we do it in TXT, that is, all the monthly withholding information, in general accounting systems download it in a TXT and that’s how it’s uploaded to the system. Then there are others, today other applications we have in the firm that the format is CSV. That one specifically I don’t like, but well.
+
+15:26 - Axel
+Of course. Good. So, it would be TXT or CSV, which is what, well, is worked with in your company.
+
+15:36 - Interviewee
+Yes. Yes. Good.
+
+15:39 - Axel
+Excel no, I mean, they don’t usually use that.
+
+15:44 - Interviewee
+I’m thinking, for uploading files like that, Excel no. OK. But if you tell me that I’m going to see it like an Excel subledger and later, the tool will throw me an error type and it’s easy to identify if an Excel, obviously, because of the filters and all.
+
+16:06 - Axel
+Good.
+
+16:07 - Axel
+Perfect.
+
+16:08 - Axel
+Well, then, here, well, this demo I showed you only allows you to analyze one image at a time.
+
+16:19 - Axel
+But, well, ask you if this way is useful to you or you would need to be able to upload several images, I mean, images of several invoices and that it exports a single file with all of them?
+
+16:36 - Interviewee
+So that, I mean, seeing it from the functional point of view, I would prefer a set of images so I don’t have to download several files. Then pass it to one single.
+
+16:57 - Axel
+Very good. Perfect.
+
+17:00 - Axel
+And then, ah, well, this more a matter of application utility, ask you, well, you upload one, you upload many images, would you prioritize it to be as fast as possible? I mean, that it returns the information, what the application understands as fast as possible, or that it be as accurate as possible, even if that means being a bit slower, right?
+
+17:30 - Interviewee
+To be more accurate. Yes, I would prefer accuracy. Obviously, today we work with files that maybe take a while, But if not I could, because of the anxiety I handle, I couldn’t wait too long for it to process the info. But yes, obviously, accuracy. Because otherwise it wouldn’t be useful to me if the information is not exact.
+
+17:59 - Interviewee
+Perfect. Good.
+
+18:02 - Axel
+And, well, and then the question is, well, beyond this of being able today to upload several invoice images and then it returns you a file with their information. Ask you if you would see any other functionality or any other use that you would see related to this that would be good to come in the application. I’m thinking.
+
+18:37 - Interviewee
+Oh, I don’t know. There I, I don’t know if another functionality, but maybe, well, we handle invoices in PDF. I don’t know if it’s something you have there also to develop in the app. But we don’t handle invoice images, like a photo or a scan, but a PDF. Another thing, I don’t know, maybe some reading of some other file that is not an invoice, that you also need to pass to Excel or to Word in PDF, you know? You have to modify some regulation, for example. It occurs to me that you have to pass it to Word. I don’t know, another thing. No. No, no, it’s perfect.
+
+19:43 - Axel
+It’s fine, yes. The truth is nobody proposed it. For example, the PDF, so.
+
+19:49 - Interviewee
+Yes, I’m telling you because we handle a lot of PDF. So, when you showed me the image, it’s like we don’t handle images because besides it’s super cumbersome for the view that sometimes, you know, it doesn’t come out well and all. So, we handle a lot in PDF. That even if you enter AFIP, the invoices are loaded in PDF too, at least the sales ones. And also maybe, no, well, I think that, I mean, it would be the same. Because I’m thinking, we download, for example, there is a service in AFIP called “mis comprobantes” where you see issued and received vouchers. And although you don’t have the file in PDF or image, maybe that you have to end up passing to the accounting system.
+
+20:45 - Interviewee
+So, there is an intermediate between that Excel we download and to pass to the accounting system.
+
+20:52 - Interviewee
+It occurs to me, I don’t know.
+
+20:56 - Interviewee
+that instead of being a file format, be specific to the application they use.
+
+21:04 - Interviewee
+As you said, for example.
+
+21:06 - Axel
+Yes. OK.
+
+21:09 - Interviewee
+Output format, specific to the company’s management system. And now everything came to me. And I understand that you are creating so that I download a file. Maybe? It could also be and that directly, I understand anyway that this has more to do with the accounting system policy, but that you can directly, I don’t know how it’s said, like link to the accounting system and that it doesn’t download a file but passes directly. I don’t know if I explained myself.
+
+21:44 - Axel
+Yes, yes, like instead of you having to do the intermediate work of downloading and uploading it to the system, that directly this already sends it to the system. Yes, it occurred to me.
+
+21:55 - Interviewee
+I mean, I’m not capable of. Of loading it and manually uploading it.
+
+22:02 - Axel
+Good.
+
+22:03 - Interviewee
+Anyway yes, I mean, it’s a lot if you can convert it, upload the image and it downloads it to you in an Excel and upload it, a lot, so…
+
+22:24 - Axel
+Yes, that’s what we’re going to aim to do. And well, to finish the interview, nothing, if there is anything else you would be interested in commenting or adding, that wasn’t asked, wasn’t mentioned, that you would be interested in mentioning.
+
+22:45 - Interviewee
+I think no, because The previous questions, I think I covered more or less all the ideas that come to me based on this topic. That, I mean, it’s a cumbersome job the first part of the month of having to upload these vouchers. So the tool comes super good for, besides, it helps reduce hours. You’re not putting a whole day loading invoices. That was what happened to me back when I started working.
+
+23:21 - Axel
+Of course. I don’t know if that’s what I’m trying to do. It’s like, I’m not telling you in 10 minutes, but in an hour. And if you go manually, some machine already does all that for you.
+
+23:36 - Interviewee
+Of course. Yes. I mean, I don’t know, as a conclusion, I think the tool is good for this, for the issue of reducing hours and being able to see other things cover other topics that maybe this specific topic of uploading invoices doesn’t add value to the client. Because you generate a subledger. It’s the same if I see the total in AFIP and do the filing like that and I don’t really know how to tell you. It’s an.
+
+24:11 - Interviewee
+internal of the recommenders so that later the final results are seen which are the ones the client sees.
+
+24:19 - Interviewee
+Exactly, yes. Yes, yes. That our knowledge, beyond seeing the invoice and being able to interpret it, another thing already in the long term, doesn’t give us other knowledge. It’s just that. So, no, it’s cool.
+
+24:39 - Axel
+Good. That can be, for example, a balance sheet or a statement of accounts or something like that, you tell me, right?
+
+24:47 - Interviewee
+For it to be something more for the client? Of course. That is, well, while the tool is processing, say it can take an hour, I can start doing something else in the meantime. Instead, loading the invoice manually is being in front of the computer and being me, that at some point the person who is doing it gets bored and maybe starts loading the invoice data wrong. Of course.
+
+25:16 - Axel
+Yes, because of tiredness or wear. Yes, every month, the month starts and you know you have to start loading 500 invoices.
+
+25:26 - Interviewee
+Like it already starts without desire.
+
+25:29 - Axel
+That you get the salary is like it motivates you a bit, but.
+
+25:37 - Interviewee
+Of course, but for that part I say, No. Besides, it’s not one client, it’s several clients that you’re dedicating all this amount of hours that, as I was telling you before, for me personally it’s not added value. Good. Awesome.
+
+26:01 - Axel
+Well, that would be the interview.
+
+26:04 - Axel
+Those are the questions. Nothing, thank you for taking this time so I can consult this with you, to know a bit more about your day to day and, well, how my proposal would be useful.
+
+26:19 - Interviewee
+Great. Thank you, Axel, and also for letting me participate. Obviously, any doubt or if something wasn’t understood well, let me know and we’ll see it.
+
+26:30 - Axel
+No problem. Awesome.
+
+26:32 - Interviewee
+Thank you very much. Thank you very much.
+
+26:33 - Axel
+So well, I stop sharing here and nothing, well, have a good weekend and again, thanks for your time.
+
+26:45 - Interviewee
+No, thank you and I hope it works and that we can be using it soon.
+
+26:51 - Axel
+I hope that too.
+
+26:52 - Interviewee
+Yes, it will come out.
+
+26:53 - Interviewee
+Well, thank you for your time and nothing, as I was just saying if something wasn’t understood let me know and we’ll see it again. Thank you very much, have a nice day.
+
+27:14 - Axel
+Same to you, bye.
+
+27:17 - Interviewee
+A little kiss Axel, bye.
+
+27:20 - Axel
+Bye.

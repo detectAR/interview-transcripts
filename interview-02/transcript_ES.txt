@@ -1,0 +1,269 @@
+0:00 - Entrevistada
+Bueno, vamos adelante.
+
+0:01 - Axel
+Primero una pequeña introducción de mi idea. Básicamente mi proyecto de tesis es la posibilidad de leer facturas, imágenes de facturas, ya sea una imagen o un PDF, y con eso una máquina, una computadora, pueda interpretar la imagen, entender el contexto de la factura, leer el texto, lo que parezca escrito, y con eso sacar un archivo, ya sea Excel, ya sea CSV, con el que se trabaje, con el que necesiten trabajar vos u otros compañeros, para facilitar el proceso de cargado de facturas a la computadora.
+
+0:47 - Entrevistada
+Sí, sí, perfecto. Bien.
+
+0:49 - Axel
+Y la idea de esta entrevista principalmente es primero averiguar qué información de una factura sueles utilizar. Yo te voy a mostrar las imágenes de ejemplos de facturas. Preguntarte eso, ver cuándo vos ves los campos que necesitas sacar para hacer tu trabajo. Y después mostrarte una pequeña demo de algo que estuve trabajando. Le paso una foto en una página web, toco un botón que la procesa y de eso sale un archivo Excel feo, no es para trabajar, es algo de prueba. Y una imagen que te muestra, bueno, cómo el modelo interpretó ese texto y qué considera que es, si es el total de la factura, si es la descripción de un ítem, si es una dirección. Ya de base, es muy inicial el proceso, los modelos han estado muy bien nuevos, entonces falla bastante, pero es como algo para mostrar cómo cuál es la idea, lo que apunto. Perfecto. Bien, primero unas pequeñas preguntas sobre todo para ver qué usuarios son las facturas, con qué frecuencia trabajas con ellas y cuánto influye en tu rutina laboral.
+
+2:13 - Entrevistada
+Diariamente te diría que trabajo con facturas y la rutina La verdad que el que es contador siempre tiene facturas para procesar como compras o como ventas.
+
+2:30 - Axel
+Es algo bastante de rutina. Constantemente teniendo que procesarlas, todos los días.
+
+2:38 - Entrevistada
+Sí, en realidad depende del cliente. Yo tengo un estudio, entonces tengo distintos clientes. Nosotros procesamos las facturas de todos los clientes y, en general, el mayor tiempo es en las dos semanas del medio del mes, o sea, sería la segunda semana y la tercera semana del mes, que es cuando procesamos para hacer las liquidaciones de impuestos, como hacer el IVA e ingresos brutos, ahí necesitamos ver todas las facturas y armamos un Excel con los datos que nos interesa. Y, además, después, por año armamos el balance y ahí posiblemente por ahí ve alguna factura más. Pero si el Excel que armamos para hacer el IVA e ingresos brutos está completo, o sea, después no hace falta ver más las facturas.
+
+3:33 - Axel
+Ya con eso ya se puede armar el balance anual. Sí, sí. Perfecto. Bien. Y la otra pregunta es, bueno, es, creo que ya me respondiste, pero ¿con qué frecuencia pasa la información de las facturas a las computadoras?
+
+3:50 - Entrevistada
+Y eso, en la semana, en el mes te diría dos semanas se pasa, o sea, se pasa una factura, ¿no? Una vez que pasé los datos de una factura ya está, ya no necesito ver más, pero la tengo que pasar completa la información.
+
+4:08 - Axel
+Y eso depende de la cantidad de facturas que genere el cliente. Claro, claro. Perfecto. Bueno, ahora sí te voy a mostrar unos ejemplos de facturas y voy a preguntar qué campos son lo que suele ser.
+
+4:37 - Entrevistada
+Dale.
+
+4:38 - Entrevistada
+Bien.
+
+4:39 - Entrevistada
+poco esto pero yo estoy en el celu así que ahora voy a ampliar un poquito es una factura de acá de argentina si la idea la idea es hacerlo con facturas de argentina al menos inicialmente ok después veré si no no está bien yo era de otro país, me tengo que hacer los cambios. Bueno, el primer dato que yo necesito es la fecha. Fecha de emisión sería, ¿no?
+
+5:20 - Axel
+¿Cómo? La fecha de emisión, sí, sí.
+
+5:24 - Entrevistada
+Que es lo que está arriba a la derecha.
+
+5:29 - Axel
+Esto de acá. Sí.
+
+5:31 - Entrevistada
+Después, el tipo comprobante si es A, B o C que es la letra del medio, después el número de factura que son cinco dígitos por un lado y ocho por el otro, después el quit de quien emite la factura, la razón social de quien emite la factura, Y después sería la descripción de la, espera, porque la descripción de la factura me sirve para otra cosa. Después pongo el neto grabado, el IVA, otros conceptos que pueda haber como percepciones de ingresos brutos. En ese caso necesito la apertura por cada uno de esos otros rubros que pueden llegar a aparecer. Porque acá, viste, se pueden llegar a percibir desde las 24 jurisdicciones. Y yo necesito saber el monto de cada jurisdicción, ¿sí? Y el monto total. Después. ¿Cómo? Eso que me decís de los impuestos es lo que aparece acá al final, ¿no?
+
+6:50 - Axel
+Esto de IVA.
+
+6:52 - Entrevistada
+Percepción de IVA, sí. Otros impuestos, percepción de ingresos brutos. Yo todo esto lo necesito discriminado, ¿sí? Perfecto, todo discriminado. Y después, en cuanto al concepto, a ver, necesito tener claro qué es para ver a qué cuenta contable imputarlo. Si son, por ejemplo, no sé, qué sé yo, fotocopias, ¿sí? Entonces ahí lo podría imputar a gastos de librería. Necesito tener el, ¿cómo se llama? El plan de cuentas de la empresa para ver a dónde imputarlo, ¿sí? Puede ser un honorario profesional, entonces ahí lo imputo seguramente a una cuenta de resultado que sea honorarios. Por ahí soy bastante técnica en esto, ¿no?
+
+7:54 - Axel
+No, no, se entiende. Me imagino que vos dices, estás leyendo la descripción y en base a la descripción.
+
+8:03 - Entrevistada
+Lo tengo que imputar a alguna cuenta del balance, ¿sí?
+
+8:07 - Axel
+Bien.
+
+8:07 - Entrevistada
+Entonces, la descripción me sirve, pero no sé si me sirve todo lo que diga la factura. Por ahí me sirve que automáticamente me alimente a la cuenta contable que está vinculada con ese ese gasto. En el caso de gastos, después también tengo la de las ventas propias del contribuyente, entonces ahí lo que necesitaría sería tener claro qué es lo que vende, porque hay clientes que venden bienes, clientes que venden servicios, y dentro de servicios tiene distintos servicios, entonces ahí lo mismo, es necesito identificar el concepto de la factura con alguna cuenta contable, ¿sí? Porque hay veces que los ingresos también se asignan a distintas cuentas, porque hay empresas que tienen alquiler de inmuebles y además prestan un servicio. Entonces, el alquiler de inmuebles va seguramente a alquileres ganados y los servicios va a otra cuenta de servicios ganados, ¿sí?
+
+9:18 - Axel
+¿Eso lo definís vos o es algo que se acuerda con el cliente?
+
+9:25 - Axel
+¿Qué cuentas contables?
+
+9:26 - Axel
+¿Qué tantas cuentas contables? Lo defino yo. Perfecto.
+
+9:30 - Axel
+Bien.
+
+9:31 - Axel
+Perfecto.
+
+9:31 - Axel
+Y ahora te voy a mostrar otra foto de un caso de, creo que es una factura de servicios, que cuenta con varias de vencimiento y ahí era más enfocada mi pregunta, ¿qué pasa en esos casos? Si importa la fecha de vencimiento, el segundo vencimiento.
+
+9:56 - Entrevistada
+A ver, depende el trabajo que haga el contador. En mi caso, yo trabajo desde afuera de las empresas, con lo cual todo lo que son los pagos para pagar al vencimiento, eso yo no me dedico a tenerlo presente. Entonces, a mí en particular no me sirve saber el vencimiento. ¿Vos estás hablando del vencimiento del CAE o el vencimiento de la factura para pagarla?
+
+10:28 - Axel
+No, esto, que tiene como dos fechas de vencimiento y eso hace que el importe total sea más grande.
+
+10:37 - Entrevistada
+No, eso le importa a la persona que paga. De todas formas, suponete, si yo tengo que procesar una factura que al pagarlo, al vencimiento, suponete mil pesos y si lo pagas después es mil cincuenta, yo voy a necesitar saber en qué fecha se pagó para ver si tengo que contabilizar los mil o los mil cincuenta, ¿sí? Sí. Entonces, eso puede ser importante, pero Eso es, involucra más a la gente interna de la empresa, ¿sí? Porque el contador abarca muchas cosas. Yo trabajo desde afuera de la empresa. Entonces, yo necesito esa info de las facturas en general. Ahora, si hay alguien interno de la empresa que es quien paga las facturas o las cobra, ahí sí la fecha esa le va a ser relevante, ¿sí?
+
+11:37 - Axel
+Entonces cuando te pasan una factura para procesar probablemente o viene un sellito o algo te aclara cuándo fue la fecha de pago.
+
+11:49 - Entrevistada
+Sí, para esos casos en que el precio del servicio cambia dependiendo de la fecha de pago, sí.
+
+11:57 - Axel
+Perfecto.
+
+12:03 - Axel
+Perfecto. Con respecto al CAE y su vencimiento, ¿eso lo consideras?
+
+12:10 - Entrevistada
+No, no, yo no, pero sirve para ver que la factura no sea apócrifa, ¿sí? ¿Sabes lo que es apócrifa?
+
+12:21 - Axel
+Que no sea legal, ¿no?
+
+12:23 - Entrevistada
+Claro, claro, claro. Entonces, hay sistemas de contabilidad que sé que cuando pasan las facturas valida el CAE para que no esté dentro de la nómina de las facturas apócrifas. Pero eso es otra tarea.
+
+12:43 - Axel
+Para mí, para lo cotidiano y para mi trabajo, no lo uso. Perfecto. Genial. Bueno, con estos ejemplos ahora sí te voy a mostrar una demo del producto que está armando. Es muy sencillito, básicamente la idea es tener una página web, una aplicación móvil, una aplicación de computadora, donde uno le va a subir un Yo acá tengo unos ejemplos, voy a mostrarte con los que vimos recién. Por ejemplo, con los impuestos. Acá se carga la imagen en la página, una previsualización de la imagen. Toco acá para procesar. Acá el modelo está analizando la imagen, está intentando inferir qué es el total.
+
+13:52 - Entrevistada
+Claro. Claro. Ahora va a salir, y salen dos cosas.
+
+13:57 - Axel
+Uno lo que vendría a ser el Excel, con lo que trabajarías más, solo que está en un formato no operable para contadores, sino que más bien es algo que demuestra qué leyó y cómo lo interpretó, si es el total, si es una descripción, si es una dirección. Eso no tiene mucho valor, pero sí te puedo mostrar una imagen que es más claro de, bueno, Ahora te demuestro más agrandado Bien, esta sería la imagen Obviamente no vas a trabajar con esta forma sin imagen Es solamente lo más visual de qué es lo que está haciendo el modelo por atrás Entonces por ejemplo acá acá por ejemplo entendió que esto es el punto de venta y el número de recibo y lo leyó bien como 0003 y todos los dígitos de la factura la fecha de emisión acá puede ver que entendió que es la fecha de emisión como el 26 de febrero del 25 pero bueno como es algo muy temprano también tiene sus fallas por ejemplo acá el quit esto lo interpretó como que es el el identificador de ingresos brutos, no el valor de ingresos brutos, pero el identificador que a veces le ponen como el número, ¿no?
+
+15:30 - Entrevistada
+Sí.
+
+15:30 - Entrevistada
+Lo que pasa es que en este caso, ingresos brutos, si estás en convenio multilateral, el número de inscripciones es el quit, es lo mismo.
+
+15:42 - Axel
+Pero no necesariamente. Pero no necesariamente.
+
+15:43 - Axel
+Perfecto.
+
+15:44 - Axel
+Bien.
+
+15:44 - Axel
+Un caso muy claro, por ejemplo, es acá, que acá entiende bien que este es el total de la factura, 707.436, pero tiene fallos y también a veces que interpreta otras cosas como el total. Por ejemplo, cree que el subtotal, el total neto, también es el total. Falta pulirlo, le falta cambiar cosas, o sea, entiende que esto es, digamos, la etiqueta de subtotal, Pero el valor lo interpreta como el total.
+
+16:17 - Entrevistada
+OK.
+
+16:18 - Axel
+Pero, bueno, la idea es que cuando sea algo más utilizable, algo que realmente puedan utilizar vos o otros contadores, es que esto se interpreta como el subtotal, esto como un impuesto, otro impuesto, otro impuesto, así.
+
+16:35 - Entrevistada
+Y el total.
+
+16:36 - Axel
+Bien. Obvio que el modelo lee todo y lo que no es de interés no lo considera, lo clasifica como dato innecesario que no aporta valor. Que justamente por eso estas preguntas que te hacía de bueno, que te interesa, que si vas a ver de todo esto que se lee, qué es lo que el modelo debería darle importancia al momento de procesarla. Entonces bueno, te muestro un segundo el me mostró un ejemplo de cómo usan un cuenta, cómo usa Subio, cómo lo usa Tango, que tiene como un Excel todo ordenadito por factura con los campos, pero acá te muestro cómo es justo. Te lista las palabras, te dice acá he leído factura, acá he leído la de el de punto de venta con el número de recibo, pero bueno, tiene sus fallos.
+
+18:03 - Entrevistada
+Claro, pero si esto lo llegas a poder ordenar de otra forma, entiendo que es súper importante tener, digamos, es de súper utilidad, eso quise decir. Sí, sí, sí, claro.
+
+18:20 - Axel
+Obviamente la idea no es el tener un único archivo por factura, la idea sería tener una fila por factura.
+
+18:30 - Entrevistada
+Claro, con cada columna que sea cada cosa que es la que se necesita.
+
+18:38 - Axel
+Exactamente, sí, sí, sí. Pero bueno, esto es un pequeño ejemplo de lo que estoy apuntando a hacer y en base a eso, ya con una idea, me quedan unas preguntas para hacerte en base a, bueno, el producto y, bueno, cómo le como le verías la utilidad, qué requerirías que hiciera el sistema como para que te sea útil, ¿no? Bien, entonces la primera pregunta que te tengo, ya te lo muestro con las opciones, sería, bueno, ¿cómo se te ocurriría que ibas a usar la aplicación? Si bien como una aplicación en el celular, como una página web, como una aplicación de la computadora...
+
+19:22 - Entrevistada
+aplicación de la página
+
+19:27 - Axel
+No, en la computadora porque tengo los pdfs de las facturas acá en la computadora. Digitalizar una factura física, por ejemplo, que tenés que sacar una foto, necesitas conseguir la imagen. ¿Eso lo solés hacer sacando una foto con tu celular? ¿Lo escaneas con un escáner? ¿No lo haces?
+
+20:04 - Entrevistada
+Saco una, últimamente no lo hago porque los clientes ya me lo mandan en pdf, pero si no saco una foto y después la bajo en pdf.
+
+20:17 - Axel
+Y si no, sacás una con celular sería, ¿no?
+
+20:30 - Entrevistada
+Sí.
+
+20:33 - Axel
+Bien.
+
+20:34 - Axel
+Sí. Bueno, y a la salida. O sea, lo que esperas como archivo.
+
+20:45 - Entrevistada
+De producto, un Excel. Un Excel.
+
+20:49 - Axel
+Sí, sí, un Excel. Perfecto. O sea, con CSV u otro tipo de archivo no... Yo no me manejo, no lo uso.
+
+21:02 - Entrevistada
+Bien.
+
+21:03 - Axel
+Perfecto.
+
+21:04 - Axel
+Y tu idea sería trabajarlo subiendo un una imagen a la vez o te serviría que sean imágenes de varias facturas y que las proceses todas de una?
+
+21:18 - Entrevistada
+Y eso estaría bueno, que le marco un rango de archivos y que me lo procese todos, sí, más que de una, de varias.
+
+21:30 - Axel
+Bien, subir un rango de imágenes y que procese todas. ¿Y que salga un único archivo con todas las facturas que le pasaste? Sí Después algo más que no es tanto de funcional sino más bien como de performance del proyecto La pregunta viene más por sí priorizarías la velocidad, es decir, que el modelo responda lo antes posible, ¿o bien la precisión? Es decir, que sea lo más preciso a lo que se ve en la imagen. Más preciso.
+
+22:21 - Entrevistada
+Lo más preciso. Porque yo lo pondría a, le marco y que el sistema se tome el tiempo, pero necesitaría que la info sea válida, ¿no?
+
+22:36 - Axel
+Bien. O sea, sacrificarías más tiempo a cambio de...
+
+22:43 - Entrevistada
+Sí, sí, que tenga bien la calidad de la información.
+
+22:52 - Axel
+Perfecto.
+
+22:53 - Axel
+Y capaz como algo más secundario del sistema, ¿se te ocurriría alguna otra funcionalidad que verías útil para este proyecto? Que sea no solo subir imágenes y exportarlo como un archivo Excel, ahí es lo que le vendrías también de utilidad, que te serviría, que incluya en el sistema.
+
+23:20 - Entrevistada
+Y por ahí, si yo le marco un rango de facturas, después que me pueda hacer el asiento contable. Eso es otra cosa, ¿no? Bien específico de contador. Pero estaría bueno, una vez que yo, viste, te dije que depende del concepto, que lo impute a una cuenta contable. Entonces, después, una vez que yo le digo, bueno, procesá todas estas facturas de compra, que me arme el Excel y me tire el asiento de las compras.
+
+23:53 - Axel
+OK. O sea, que lea las descripciones de los productos, entienda a qué categoría corresponde. Y te lo divide en las cuentas contables.
+
+24:03 - Entrevistada
+Sí. Yo te estoy diciendo lo que a mí más me conviene, ¿no?
+
+24:10 - Axel
+Sí, sí, sí, está perfecto. No sé qué es el objetivo de esto, pero bueno. Y ya para finalizar, en base a lo que estuvimos hablando, lo que mostrando, si hay algo más que te verías interesante agregar, que verías que podría ser útil para este proyecto. No, no, lo del asiento, es lo que te dije antes, eso. Bien. Perfecto. Bueno, nada, eso sería Esto sería un poco entonces la entrevista, agradecerte por tu tiempo. No, por favor.
+
+25:33 - Entrevistada
+Bueno, suerte con esto.
+
+25:35 - Entrevistada
+Después lo quiero ver.
+
+25:40 - Axel
+Ya mucha presión. Vamos a pensar que sale.
+
+25:52 - Entrevistada
+Sí, sí, te va a salir y te va a ir bien, Axel, estoy segura.
+
+25:54 - Axel
+Bueno, muchas gracias. Te mantengo al tanto, a ver como los avances y necesito algo más de información.
+
+26:03 - Entrevistada
+Desde ya pregúntame. Perfecto.
+
+26:06 - Axel
+Muchísimas gracias de vuelta por tomar el tiempo de la entrevista.
+
+26:14 - Entrevistada
+No, de nada. Bueno, dale, después hablamos, ¿sí? Dale. Te mando un beso grande.
+
+26:22 - Axel
+Gracias.
+
+26:25 - Entrevistada
+Chao, chao.
+
+26:30 - Axel
+Chao.

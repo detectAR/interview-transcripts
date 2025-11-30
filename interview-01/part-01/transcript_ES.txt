@@ -1,0 +1,416 @@
+0:00 - Axel
+El motivo de la entrevista de hoy es consultarles a diferentes contadores o gente que se dedica al procesamiento de facturas y comentarles mi propósito del proyecto en el que puedas subir una foto de una factura, y que un sistema con inteligencia artificial pueda interpretar la imagen y de eso pueda salir un archivo de computadora de formato estructurado. Puede ser un Excel u otro archivo que les sea de utilidad a los contadores en su trabajo rutinario con las facturas. En primer lugar, voy a mostrarte diferentes ejemplos de facturas y en base a eso saber qué información es relevante al momento de extraer, qué es lo que se suele leer de una factura, y por otro lado mostrarte una demo que si bien está en un estado muy inicial y tiene muchas fallas, algunos datos ya puede inferir y dado eso se puede asumir que si se le da un mejor entrenamiento se puede obtener un modelo viable para usarse.
+
+0:02 - Entrevistada
+Perfecto
+
+0:03 - Axel
+Entonces, primero te tengo que preguntar si está bien que se grabe la entrevista, y lo que se hablará aca puede figurar como transcripción en la tesis y por ende va a poder ser leído por mis evaluadores al momento de leer mi tesis
+
+0:04 - Entrevistada
+De acuerdo
+
+0:05 - Axel
+Bien, perfecto. Primero, para empezar, voy a hacerte una preguntas sencillas. ¿Con qué frecuencia trabajas con facturas y qué tanto eso influye en tu rutina laboral?
+
+0:06 - Entrevistada
+Y mas o menos diría el 60% de mi tiempo porque esa información yo la utilización para liquidar impuestos mensuales. A través de las facturas de compras, mensualmente, yo tengo que liquidar el IVA y los ingresos brutos porque en general las facturas de compras tienen percepciones que son como pago a cuenta del impuesto y es información sensible al momento de liquidar el impuesto. Vale la pena aclarar que también debo procesar facturas de venta, pero eso está más normalizado en la página de la AFIP, o de ARCA hoy por hoy.
+
+0:15 - Axel
+Facturas de ventas, pero esos ya están más normalizados en el sistema. Por el sistema de ARCA, ex AFIP. Bien, perfecto. ¿Algo más para aclarar sobre eso? No, no eso.
+
+0:22 - Entrevistada
+O sea que el procesamiento, la bote de facturas de ventas, de compras, hoy por hoy las facturas de venta convencionales están más normalizadas, salvo los tickets o facturas de servicio, pero eso es muy específico. Sí tenemos problemas todavía con el tema de facturas de compra que no están todas en página, entonces lo que uno tiene que hacer es procesarlas, como te decía, para poder liquidar los impuestos y a su vez ir alimentando la contabilidad de la empresa con el objetivo de obtener un balance también en cierre de ejercicio.
+
+0:59 - Axel
+Perfecto. Bien. ¿Y con qué frecuencia pasas esa información de facturas a la computadora?
+
+1:12 - Entrevistada
+Una vez por mes.
+
+1:15 - Axel
+¿Una vez al mes?
+
+1:18 - Entrevistada
+Cada cliente, todas las compras, algunas están procesadas, quizás el cliente ya me las pasa porque tiene un sistema y otras tengo que pasarlas a un Excel o a mi sistema. ¿Muchos sistemas hoy por hoy te pueden permitir migrar esa información de un Excel o de otro formato para no tener que volver a procesarlo?
+
+1:47 - Axel
+Tienen que procesar a mano. Viernes al mes y todo lo que haya operado el cliente en ese último mes sería?
+
+1:56 - Entrevistada
+Claro, generalmente es a mes vencido. Yo cuando termina el mes le pido la información, le envío un mail pidiéndole las facturas de compra, porque como te digo las ventas las puedo obtener, a fin de procesarlo. Hay clientes que me mandan los comprobantes, hay clientes que me mandan un Excel y hay clientes que me mandan del sistema que usan. La complicación más grande es con los clientes que te mandan los comprobantes, ¿no?
+
+2:26 - Entrevistada
+Claro, el problema está con los que mandan los comprobantes.
+
+2:30 - Entrevistada
+De todas formas, esta metodología también sería útil para el dentro de la misma empresa, la persona que tiene que cargar el sistema, Como te digo, el cliente que ya tiene un sistema operativo, un sistema de gestión, que me manda un reporte, pero hubo alguien que lo tuvo que cargar. Entonces una lectura de esos comprobantes también le permitiría al sistema de gestión del cliente alimentarlo sin tener que procesar uno a uno.
+
+3:03 - Axel
+También podría ser útil para los clientes que no cargan su sistema de gestión. Perfecto. Bien. Bueno. Sí, ahora te voy a mostrar algunas imágenes de facturas y comentarme qué información consideras que es relevante o consideras más bien usada para cuando tenés que cargar esto para los impuestos y todo eso. Así que ahora te comparto pantalla. Entonces primero voy a empezar con una de tipo AFIP, que es como la que genera el sistema de AFIP o ARCA. Acá vemos la imagen. ¿Te voy diciendo, Chris?
+
+3:57 - Entrevistada
+Sí, sí, yo voy anotando.
+
+4:00 - Axel
+¿De todo esto que ves en la factura qué es lo que contas?
+
+4:08 - Entrevistada
+Primero la fecha de emisión, después el tipo de factura, C, B, A
+
+4:18 - Axel
+C, B larga o A
+
+4:21 - Entrevistada
+No sé si te interesa quién recibiría cada tipo, en general son C y A para liquidar el IVA. Después, el número de factura, que es muy importante, la primera parte como la última. La primera parte es el punto de venta, como dice ahí, y el otro número de comprobante. Luego, la razón social del comprador, el quit.
+
+4:53 - Axel
+del comprador, no importa el del vendedor.
+
+4:56 - Entrevistada
+No, porque es... Perdón, la estoy viendo, es una factura que yo recibo, perdón, es la parte de arriba, el vendedor.
+
+5:07 - Axel
+El vendedor, ok.
+
+5:09 - Entrevistada
+Porque acá abajo siempre voy a figurar yo, o mi empresa.
+
+5:14 - Axel
+Ok.
+
+5:15 - Entrevistada
+Viste que tenés todos los datos, tenés la empresa y el número de quit. Abajo son mis datos siempre, ¿no? Después, si querés bajar...
+
+5:29 - Entrevistada
+O sea, domicilio no, condición frente al IVA no, ingresos brutos no. Eso es importante, pero bueno, yo, por ejemplo, al ver una factura C, sé que es un monotributista. Los únicos que emiten factura C son los monotributistas. Si emite una factura A, es un responsable inscripto. Una factura B, es un responsable inscripto, la diferencia es a quién está destinada. Una A es para otro responsable inscripto y una B es para un no responsable inscripto.
+
+6:01 - Axel
+O sea A para responsable inscripto, B para responsable no inscripto, C para responsable inscripto.
+
+6:07 - Entrevistada
+Para cualquier contribuyente que no sea responsable inscripto. Y otro tipo de factura que puede recibirse es M también. Sí, son aquellos responsables que están con algún problema, le están debiendo algo a la AFIP y hay que retenerles mayor cantidad de impuesto, entonces es importante saber si es M. Que le deben a la AFIP. Ok. Si hay algún incumplimiento, algún faltante, por lo cual ARCA no les está otorgando la posibilidad de emitir facturada.
+
+6:42 - Axel
+Ok, y por ello... Arca no les permite generar factura A. Bien.
+
+6:49 - Axel
+Y me decís que la condición frente al IVA está atado al tipo de factura, ¿no? No cambies. Condición frente al IVA está atado al tipo de factura. Dice que A es responsable en monotributo.
+
+7:13 - Entrevistada
+No, C.
+
+7:15 - Axel
+C, responsable monotributo. A es responsable inscripto. De responsable inscripto a responsable inscripto sería.
+
+7:28 - Entrevistada
+¿Cómo la diferencia? La factura A la emite un responsable inscripto para un responsable inscripto. Y la B de un responsable inscripto a otro que puede ser exento, consumidor final, monotributista.
+
+7:49 - Entrevistada
+Bien, y en el caso de C siempre el que lo genera es un responsable monotributo.
+
+7:58 - Entrevistada
+Exacto, yo cuando liquido el IVA le liquido el IVA a un responsable inscripto por eso como es responsable inscripto liquida IVA entonces ese responsable inscripto solo va a recibir factura C o factura A y eventualmente una M. ¿Y cuando es el comprador? El vendedor. Mi factura de compra es de un yo le compro a un vendedor.
+
+8:36 - Axel
+Claro, claro, pero en ese caso vos sos el comprador porque sos como comprador sos responsable de scripto.
+
+8:42 - Entrevistada
+Sí, sí, sí. Claro, exacto. Los responsables de scripto liquidan IVA solamente. Entonces vas a ver factura C, A o M.
+
+8:51 - Axel
+C si viene un monotributista, A si viene otro responsable de scripto, M si...
+
+8:57 - Entrevistada
+Es un responsable de scripto que tiene alguna dificultad para emitir todavía comprobantes ¿El periodo facturado?
+
+9:05 - Axel
+¿La fecha de vencimiento? Sí, la fecha de vencimiento, pero es más que nada el efecto de saber cuándo le tengo que pagar, más financiero.
+
+9:19 - Entrevistada
+En el subdiario compras no me es tan relevante esa información.
+
+9:24 - Axel
+Sí tengo más información sensible más abajo, El subdiario de compras te refería a esto, a los ítems?
+
+9:31 - Entrevistada
+No, el subdiario de compras es cargar la factura, es ir poniendo todo lo que compré, es hacer el excel este famoso donde el detalle de todas las compras, se le llama subdiario compras.
+
+9:42 - Axel
+Es pasar toda esta información a un excel? Exacto.
+
+9:46 - Entrevistada
+Y vos no te encargas de eso? Sí, a veces las tengo que cargar, cuando tengo el comprobante físico lo tengo que cargar, también lo puedo cargar el sistema, como te decía. Todo eso me va a generar un reporte que es el subdiario compras. Si querés después te paso un ejemplo de subdiario compras para que veas.
+
+10:06 - Axel
+¿No te pasé ninguno?
+
+10:08 - Entrevistada
+No, creo que no.
+
+10:10 - Axel
+Sí, pero entonces sí te importa esta información, sólo que para ciertos casos sí, para ciertos casos no, pero a fin de cuentas... Por ejemplo, los ítems de compra.
+
+10:26 - Entrevistada
+Para el subdiario compras, que tiene como fin liquidar el IVA, no. Si ponele, por ejemplo, no estoy pensando, si yo voy a usar este reporte para cargar un sistema, imagínate que esto lo subo al subio, que es el que yo uso. Estos ítems tienen que estar relacionados con un gasto, ¿no? ¿Qué compré, Abad? ¿Qué puedo comprar? Puedo comprar cosas de librería, puedo comprar insumos para mi fábrica, puedo comprar servicios. Entonces ahí es importante saber qué compro porque va a estar relacionado con una cuenta contable. Por un lado, para liquidar el impuesto lo que yo necesito es el número, el importe neto y el IVA. Si yo también quiero alimentar un sistema de necesito saber qué se compró para vincularlo con una cuenta contable. Bien, bien, bien, ok.
+
+11:25 - Axel
+Pero en fin de cuentas, por resultados, terminás utilizando en ciertos casos. Para determinadas cosas que tengo que hacer con esa factura, sí.
+
+11:36 - Entrevistada
+Ok, información de los ítems. Incluso la fecha de vencimiento del pago me sirve para saber hasta qué fecha tengo para pagar. En ese punto, esta es la parte financiera.
+
+11:48 - Axel
+Bien, y la información de los ítems es todo, la descripción, la cantidad, la unidad de medida...
+
+11:54 - Entrevistada
+No, el concepto, porque por ejemplo esto lo mandaría a una cuenta que tenga que ver con servicios de computadora o servicios informáticos, ese gasto lo manda esa cuenta, El concepto y el importe.
+
+12:12 - Axel
+¿El concepto sería lo que dice producto barra servicio? Claro, servicios informáticos en este caso. La descripción.
+
+12:22 - Entrevistada
+La descripción y lo que sería el subtotal.
+
+12:27 - Axel
+Claro.
+
+12:28 - Entrevistada
+Porque ponerle capaz que esta empresa que me vende me puede dar servicios informáticos No sé, yo tengo otro tipo de servicio, me vende una computadora también. No sé, capaz que dentro de una misma factura tengo dos conceptos diferentes, que van a dos cuentas contables distintas.
+
+12:51 - Axel
+No te estoy variando, ¿no?
+
+12:53 - Entrevistada
+No, no, no, solo saber esto de que cuando...
+
+12:56 - Axel
+Está bien que hay casos que no lo usás, pero capaz la pregunta no se entendió bien es si en algún momento y para algún caso es necesario obtener esta información.
+
+13:06 - Entrevistada
+La verdad que si yo puedo leer la factura ya leería todo y le daría distintas utilidades en función a lo que tengo que hacer en cada momento, si es liquidar el impuesto, si es alimentar la contabilidad.
+
+13:19 - Axel
+Y bueno, lo de abajo, sí.
+
+13:21 - Entrevistada
+El neto, el IVA y el total.
+
+13:23 - Axel
+O sea, IVA acá no figura, decís como hay importe de otros tributos, sería. Sí, el IVA o si hay una...
+
+13:32 - Entrevistada
+esto justo es una factura de un monotributista, no tenés impuesto. Asociados, pero puede haber percepciones de IVA, percepciones de ingresos brutos, y a su vez las percepciones de ingresos brutos son impuestos provinciales, podés tener percepciones de varias jurisdicciones. Habría que hacer apertura.
+
+13:52 - Axel
+Sí, después tengo algunos ejemplos que además de esto dicen que está un poco más aperturado. Y por último, el CAE, ¿lo utilizás en algún caso?
+
+14:05 - Entrevistada
+¿Es para validar la factura? ¿Podría servir como para validar que esa factura sea original? ¿Tanto el número como la fecha de encimiento? Sí, podría, ambos datos.
+
+14:20 - Axel
+Sirve para validar la factura. Bien, esto sería un ejemplo. Ahora voy a mostrarte uno que es con esto que decíamos de cuando tiene aperturado los impuestos.
+
+14:39 - Entrevistada
+Viste que arriba tiene lo mismo, tiene la fecha, el tipo de comprobante, el número de factura, este compone el punto de venta, son los primeros cinco dígitos, en general son cinco ahora, no son cuatro, ojo. Y 8 de la otra parte y acá tenés dos conceptos y abajo a ver que tenés que apertura de impuestos tiene el IVA tiene el neto el subtotal sería el neto te puede figurar neto o subtotal neto o subtotal el IVA del 21 que a su vez puede haber del 10 3,5% del 27% y en caso de ser una editorial es un 2% si no me equivoco, no sé si te interesa pero son las alícuotas de IVA vigentes.
+
+15:41 - Axel
+Bien, pero cualquier tipo de IVA que figure en la factura eso tiene que estar discriminado.
+
+15:49 - Entrevistada
+Justamente la diferencia entre una factura A y una B el IVA está discriminado, con la idea de que te lo puedas tomar como pago de cuenta.
+
+16:01 - Axel
+Discriminado es, no podría juntar todos los IVAs.
+
+16:05 - Entrevistada
+Y sería mejor para tenerlo discriminado, porque es difícil de comprobar. Si vos tenés un neto del 21, es como para comprobar que te están aplicando el 21. En general te lo discriminan. Yo después lo sumo todo para tomármelo, pero es ideal tenerlo discriminado por la licuota.
+
+16:30 - Axel
+Puede ser 21, 27... 10,5 o 2.
+
+16:34 - Entrevistada
+Bien, y esto de percepción que aparece en ingresos brutos... Por un lado lo más sencillo es la percepción de que también te puede figurar como 3% o el número de resolución que es 24.414 creo la resolución si no me equivoco, ¿crees que te lo busque o lo vemos después?
+
+17:02 - Axel
+no, lo puedo buscar yo después y hay otro número de resolución también pero que quiere decir percepción de IVA bien, o sea, puede ser figure como 3% o como el número de resolución legislativa Bien.
+
+17:17 - Entrevistada
+¿Y la percepción de ingresos brutos?
+
+17:20 - Entrevistada
+Como te decía, es un impuesto provincial, algunos no te lo discriminan y te lo discriminan en otro lugar de la factura, pero puede haber de cualquier jurisdicción, depende de en qué jurisdicciones esté inscrito mi vendedor, o en dónde trabaja, en dónde opere, pero por eso puede ser cualquiera de las provincias Y eso lo necesito discriminado porque eso va a ser como pago a cuenta para cada provincia, ¿no? No las puedo mezclar.
+
+17:53 - Axel
+Bien, y pueden aparecer varias provincias también, ¿no? Necesariamente esa es la posibilidad.
+
+17:58 - Entrevistada
+Sí, por supuesto.
+
+18:00 - Axel
+Provincias como municipalidades también podría haber.
+
+18:03 - Entrevistada
+No, no, son provincias. Es una impuesta provincial.
+
+18:07 - Axel
+Bien.
+
+18:08 - Entrevistada
+Acá en este caso CAPA está separada de la Provincia de Buenos Aires, no? Es decir, que sea toda la Provincia de Buenos Aires, son dos jurisdicciones distintas.
+
+18:19 - Axel
+Bien, bien.
+
+18:20 - Axel
+Y con otros impuestos también, solo que no están discriminados, no están aperturados, pero también si tuvieron valor sería importante considerarlos.
+
+18:29 - Entrevistada
+Sí, eso es importante. Por ejemplo, en un despacho de aduana, que es muy complicado, pero te puede pasar, tengas que pagar un despacho, tenés percepción de ganancias también. Es un documento muy específico, es una compra pero muy específica.
+
+18:49 - Axel
+Bien, entonces sería todo lo anterior. Esto me imagino que peso o esto que es muy como información de la empresa no...
+
+19:06 - Axel
+No, no me interesa.
+
+19:07 - Entrevistada
+no se utiliza.
+
+19:08 - Entrevistada
+A menos que quieras darle alguna utilidad estadística después, pero en líneas generales no. Dentro de la empresa que quiera utilizar esa información para decir ah mira los 50 kilos, lo pagué tanto, cuánto el kilo hoy y en dos meses. Pero ya hay algo muy fino, ¿no?
+
+19:30 - Axel
+Sí. Bien. Y ahora te voy a mostrar uno de un caso que me apareció mientras estaba entrenando mi modelo que era con varias fechas de vencimiento, que en ese caso, bueno igual un poco me comentaste como que no se usa el nivel de contabilidad sino más bien aspecto financiero, pero a ver si es importante considerarlo. Entonces bueno, de lo primario es básicamente lo mismo que los ejemplos anteriores, con lo que dijo el primero ya alcanzaron, lo que me importaría ver en es un poco más lo que está en la segunda parte.
+
+20:08 - Entrevistada
+El total es 4.480 porque en este caso es una factura C, pero si yo lo pago dentro del segundo vencimiento tengo una diferencia. Eso es un interés. ¿No sabías cuando te hablaba hace un rato de que a mí me interesaba la descripción de lo que compro para ver a qué cuenta contable lo mando?
+
+20:30 - Axel
+Sí.
+
+20:31 - Entrevistada
+Esa diferencia entre el 4.480 y los 4.704 para mí es un interés, entonces tendría que ir a una cuenta contable que se llama interés, pero en este caso no hay un IVA, pero en otros casos sí tenés un IVA adicional por el interés. ¿Hay un IVA adicional por el interés? Claro, esto lo podés ver mucho en las facturas de servicios, pero son más complejas, de luz, de gas, vas a ver que tiene una fecha de vencimiento y en realidad tienen dos fechas de vencimiento. En la segunda hay un recargo con interés asociado. Pero ese recargo...
+
+21:08 - Axel
+Perdón, tiene un IVA asociado, me parece que te dije interés.
+
+21:14 - Entrevistada
+Ese es un interés y ese interés se le aplica a la licuadora de IVA.
+
+21:23 - Axel
+Tiene un IVA asociado. Bien, entonces es importante saber los dos. Tanto la fecha como el importe final.
+
+21:32 - Entrevistada
+El subdiario compra, en realidad voy a poner uno de los dos, pero quizás podría ser la opción, estoy pensando en voz alta, para emitir el reporte le pongamos con primera fecha de vencimiento de la factura, entonces te sale un solo importe, si la querés con segunda fecha de vencimiento te sale con el otro importe, ¿No? Se me ocurre, porque en el sitio de compra no están los dos importes, uno o el otro. Se me ocurre eso, hacer ese filtrado para que te imita el definitivo y no te mezcle. Eso más como un procesamiento posterior, ¿no?
+
+22:09 - Axel
+Una vez que ya obtenés la información, cuál de esos dos.
+
+22:14 - Entrevistada
+La información la tenés y vos después la demostrás como quieras.
+
+22:18 - Axel
+Claro, eso va a depender, bueno, cuando haga el procesamiento y cuando se hizo el pago, tomar uno o el otro.
+
+22:27 - Entrevistada
+El que emite el reporte. Y capaz que, no sé, puede pasar que cuando vos quieras emitir el reporte, todavía no venció el segundo y tenés dentro el primero. Pero bueno, no sé, eso habría que verlo después. Porque, por ejemplo, fijate, capaz que emitís el reporte el 10 y el segundo vencimiento, el primer vencimiento es el 15. Todavía no sabes si vas a apagar el primero o el segundo. Emitirás el primero y después verás que se coloca. Te estoy dando casos extremos como para pensarlo.
+
+22:57 - Axel
+Y con respecto a esto lo mismo, me dijeron que se consideran todos total, IBA responsable no inscripto.
+
+23:07 - Entrevistada
+Esto no se usa más, IBA responsable no inscripto. Ves acá por ejemplo tenés la resolución 3337 que es de ayuda, pero hay otro número también.
+
+23:21 - Axel
+Acá cuando aparece con el número, no con el porcentaje.
+
+23:26 - Entrevistada
+Sí, pero hay otra que es 24.400 y pico también. Y una cosa, fíjate que acá la percepción no dice de qué jurisdicción, no sé si en alguna parte del comprobante te lo dice, ¿Cómo, perdón? Que uno de los sistemas es percepción de ingresos brutos, pero no dice de qué jurisdicción. Hay veces que hacen eso. Y no, no sé. Hay veces que no lo detallan. Hay veces que no lo detallan, pero lo detallan en otra parte de la factura, acá no lo detallan en ningún lado, y como es considero que es provincia de Buenos Aires.
+
+24:13 - Axel
+Se asume que depende de la dirección del vendedor. Siempre hay que tratar de averiguar, verificarlo de alguna manera.
+
+24:26 - Entrevistada
+Como de última decir, bueno, asigno a Buenos Aires. No está bien, es como a salir del paso. Bien y de la segunda parte que figura acá y lo mismo, la fecha de vencimiento que usaba para la primera, la segunda fecha de vencimiento, el importe neto y el IVA el IVA es el recargo que figura acá, no no, el IVA el recargo. Acá justo es una facturación, no tenés IVA. Pero por la diferencia que hay, te podrían aplicar IVA. En general es del 10,5 el IVA de los intereses.
+
+25:19 - Axel
+El recargo tiene un IVA asociado solo si la factura es de tipo A
+
+25:25 - Entrevistada
+O ticket factura A, ¿no? Eso también. Hay factura A Ticket Factura A, y hay una factura que se llama Factura de Crédito. Estoy pensando también.
+
+25:39 - Axel
+Bien.
+
+25:39 - Axel
+Ok.
+
+25:40 - Axel
+Bueno, recién me avisó el Zoom que le quedan siete minutos en la reunión, no sé, seguimos un último corto de esta y empiezo de nuevo.
+
+25:55 - Unidentified Speaker
+Bueno, dale.
+
+25:56 - Entrevistada
+Queda mucho todavía.
+
+25:57 - Axel
+más o menos.
+
+25:59 - Entrevistada
+Bueno, dale, cortale y empezamos de vuelta.
+
+26:03 - Axel
+Cerro con este, ya el último ejemplo. Este es más de un ticket, no creo que mi tesis vaya a llegar a ser algo de esto porque se miría mucho el proyecto, pero bueno, uno de esos si tengo tiempo ya lo tengo anotado que es bueno un ticket en vez de una factura un ticket.
+
+26:21 - Entrevistada
+¿Qué factura viste que te decía yo? El punto de venta, el número de factura o el número de ticket, la fecha, arriba tenés los datos del vendedor, que son los que necesito, datos del vendedor, que puede ser el nombre, la dirección, el quit, social y quit sobre todo y después tenés una vez una ahí tenés mira la percepción de IVA resolución 2408 hay dos diferentes, no conocía esta de 1.50 y de esto dijiste punto de venta, número de ticket, fecha de emisión, datos del vendedor, los ítems, lo mismo que las facturas, o sea, para ciertos casos no se usan, para otros sí sería importante. Un ticket es mucho, un ticket en general es todo el mismo concepto, para abreviar, no sé si es así. Son productos de almacén o de refrigerio.
+
+27:43 - Axel
+Por lo que solo importa el subtotal final.
+
+27:48 - Entrevistada
+Un ticket puede tener, no sé, 50 ítems.
+
+27:53 - Axel
+Sí.
+
+27:54 - Axel
+Bien.
+
+27:55 - Axel
+El ahorro, no sé si lo aplican. Eso podría ser la bonificación, sería importante.
+
+28:09 - Entrevistada
+O directamente Tomás ahorro en realidad te pone la más la palabra ahorro, o descuento.
+
+28:38 - Axel
+Bien, y todos estos impuestos que aparecen listados acá.
+
+28:43 - Entrevistada
+Impuestos internos, hay dos percepciones de IVA y una percepción de ingresos brutos de Buenos Aires.
+
+28:55 - Axel
+21%, percepciones tanto de IVA como de ingresos brutos, ¿no?
+
+29:04 - Entrevistada
+¿importan? Sí, sí. Y a su vez las jurisdicciones de ingresos brutos.
+
+29:20 - Axel
+Bien.
+
+29:22 - Axel
+¿Esto, esta parte final?
+
+29:24 - Entrevistada
+No, nada más El total, solo sería ¿Cómo se pagó? ¿Qué dice acá?
+
+29:30 - Axel
+¿Billetera, mercado pago?
+
+29:31 - Entrevistada
+Eso también, contablemente podrías tener Si tenés un detalle, estaría bueno En la otra vi que se pagaba con tarjeta por débito Se puede agregar ese campo, pero lo ideal es que esos determinados ítems los puedas filtrar si querés que salga o no que puedas emitir, se me ocurren distintos reportes en función de la utilidad que le quieras dar, ¿no?
+
+30:07 - Axel
+Sí. Configurar para que se devuelvan diferentes campos según el tipo de reportaje. Bien.

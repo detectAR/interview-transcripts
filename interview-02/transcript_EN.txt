@@ -1,0 +1,269 @@
+0:00 - Interviewee
+Well, let’s go ahead.
+
+0:01 - Axel
+First a little introduction of my idea. Basically my thesis project is the possibility of reading invoices, invoice images, whether an image or a PDF, and with that a machine, a computer, can interpret the image, understand the context of the invoice, read the text, what seems written, and with that pull out a file, whether Excel, whether CSV, with which you work, with which you or other colleagues need to work, to facilitate the process of loading invoices into the computer.
+
+0:47 - Interviewee
+Yes, yes, perfect. Good.
+
+0:49 - Axel
+And the idea of this interview mainly is first to find out what information from an invoice you usually use. I’m going to show you the images of invoice examples. Ask you that, see when you see the fields you need to extract to do your job. And then show you a little demo of something I’ve been working on. I pass a photo on a web page, I press a button that processes it and from that comes out an ugly Excel file, it’s not for working, it’s something for testing. And an image that shows you, well, how the model interpreted that text and what it considers it is, if it’s the invoice total, if it’s an item description, if it’s an address. Basically, it’s a very early process, the models have been very new, so it fails quite a bit, but it’s something to show what the idea is, what I’m aiming for. Perfect. Good, first some little questions especially to see what users invoices are, how often you work with them and how much it affects your work routine.
+
+2:13 - Interviewee
+Daily I’d tell you I work with invoices and the routine The truth is that whoever is an accountant always has invoices to process either as purchases or as sales.
+
+2:30 - Axel
+It’s pretty routine. Constantly having to process them, every day.
+
+2:38 - Interviewee
+Yes, actually it depends on the client. I have a firm, so I have different clients. We process the invoices of all clients and, in general, the most time is in the two weeks in the middle of the month, that is, it would be the second week and the third week of the month, which is when we process to do the tax filings, like doing VAT and gross income, there we need to see all the invoices and we make an Excel with the data that interests us. And, also, later, per year we make the balance sheet and there possibly maybe see one more invoice. But if the Excel we make to do VAT and gross income is complete, that is, later you don’t need to see the invoices anymore.
+
+3:33 - Axel
+With that the annual balance sheet can already be made. Yes, yes. Perfect. Good. And the other question is, well, it’s, I think you already answered me, but how often do you transfer the invoice information to the computers?
+
+3:50 - Interviewee
+And that, in the week, in the month I’d say two weeks it’s transferred, that is, an invoice is transferred, right? Once I transferred the data of an invoice it’s done, I don’t need to see it anymore, but I have to transfer the complete information.
+
+4:08 - Axel
+And that depends on the number of invoices the client generates. Of course, of course. Perfect. Well, now yes I’m going to show you some invoice examples and I’m going to ask what fields are the ones that are usually.
+
+4:37 - Interviewee
+Go ahead.
+
+4:38 - Interviewee
+Good.
+
+4:39 - Interviewee
+a little this but I’m on the cell phone so now I’m going to zoom in a little it’s an invoice from here from Argentina if the idea the idea is to do it with invoices from Argentina at least initially ok later I’ll see if not it’s not okay I was from another country, I have to make the changes. Well, the first data I need is the date. Issue date it would be, right?
+
+5:20 - Axel
+What? The issue date, yes, yes.
+
+5:24 - Interviewee
+Which is what’s up on the right.
+
+5:29 - Axel
+This one here. Yes.
+
+5:31 - Interviewee
+Then, the voucher type if it’s A, B or C which is the letter in the middle, then the invoice number which are five digits on one side and eight on the other, then the cuit of who issues the invoice, the business name of who issues the invoice, And then it would be the description of the, wait, because the invoice description is useful to me for something else. Then I put the taxed net, the VAT, other concepts that may exist like gross income withholdings. In that case I need the breakdown for each of those other items that may appear. Because here, you see, you can get withholdings from the 24 jurisdictions. And I need to know the amount of each jurisdiction, yes? And the total amount. Then. What? That you tell me about the taxes is what appears here at the end, right?
+
+6:50 - Axel
+This VAT.
+
+6:52 - Interviewee
+VAT withholding, yes. Other taxes, gross income withholding. I need all this discriminated, yes? Perfect, all discriminated. And then, regarding the concept, let’s see, I need to have clear what it is to see to which accounting account to impute it. If they are, for example, I don’t know, photocopies, yes? Then there I could impute it to stationery expenses. I need to have the, what’s it called? The company’s chart of accounts to see where to impute it, yes? It can be a professional fee, then there I surely impute it to a result account that is fees. Maybe I’m being quite technical in this, right?
+
+7:54 - Axel
+No, no, it’s understood. I imagine that you say, you’re reading the description and based on the description.
+
+8:03 - Interviewee
+I have to impute it to some account of the balance sheet, yes?
+
+8:07 - Axel
+Good.
+
+8:07 - Interviewee
+So, the description is useful to me, but I don’t know if everything the invoice says is useful to me. Maybe it’s useful that it automatically feeds me to the accounting account that is linked to that expense. In the case of expenses, then I also have the taxpayer’s own sales, so there what I would need is to have clear what is sold, because there are clients who sell goods, clients who sell services, and within services they have different services, so there the same, I need to identify the invoice concept with some accounting account, yes? Because sometimes income is also assigned to different accounts, because there are companies that have real estate rentals and also provide a service. So, the real estate rental surely goes to earned rents and the services go to another earned services account, yes?
+
+9:18 - Axel
+Do you define that or is it something agreed with the client?
+
+9:25 - Axel
+What accounting accounts?
+
+9:26 - Axel
+How many accounting accounts? I define it. Perfect.
+
+9:30 - Axel
+Good.
+
+9:31 - Axel
+Perfect.
+
+9:31 - Axel
+And now I’m going to show you another photo of a case of, I think it’s a service invoice, that has several due dates and there my question was more focused, what happens in those cases? If the due date matters, the second due date.
+
+9:56 - Interviewee
+Let’s see, it depends on the work the accountant does. In my case, I work from outside the companies, so everything that is payments to pay on due date, that I don’t dedicate myself to having it present. So, for me in particular it’s not useful to know the due date. Are you talking about the CAE due date or the invoice due date to pay it?
+
+10:28 - Axel
+No, this, that has like two due dates and that makes the total amount bigger.
+
+10:37 - Interviewee
+No, that matters to the person who pays. Anyway, suppose, if I have to process an invoice that when paying it, on due date, suppose a thousand pesos and if you pay it later it’s one thousand fifty, I’m going to need to know on what date it was paid to see if I have to account for the thousand or the one thousand fifty, yes? Yes. So, that can be important, but That is, it involves more the internal people of the company, yes? Because the accountant covers many things. I work from outside the company. So, I need that info from the invoices in general. Now, if there is someone internal in the company who is the one who pays the invoices or collects them, there yes that date will be relevant to them, yes?
+
+11:37 - Axel
+So when they pass you an invoice to process probably either it comes with a little stamp or something clarifies when the payment date was.
+
+11:49 - Interviewee
+Yes, for those cases in which the service price changes depending on the payment date, yes.
+
+11:57 - Axel
+Perfect.
+
+12:03 - Axel
+Perfect. Regarding the CAE and its due date, do you consider that?
+
+12:10 - Interviewee
+No, no, I don’t, but it’s useful to see that the invoice is not apocryphal, yes? Do you know what apocryphal is?
+
+12:21 - Axel
+That it’s not legal, right?
+
+12:23 - Interviewee
+Of course, of course, of course. So, there are accounting systems that I know when they enter the invoices validate the CAE so that it is not within the list of apocryphal invoices. But that’s another task.
+
+12:43 - Axel
+For me, for the daily and for my work, I don’t use it. Perfect. Great. Well, with these examples now yes I’m going to show you a demo of the product that is being built. It’s very simple, basically the idea is to have a web page, a mobile app, a computer application, where one is going to upload a I here have some examples, I’m going to show you with the ones we just saw. For example, with the taxes. Here the image is loaded on the page, a preview of the image. I press here to process. Here the model is analyzing the image, it’s trying to infer what the total is.
+
+13:52 - Interviewee
+Of course. Of course. Now it will come out, and two things come out.
+
+13:57 - Axel
+One what would be the Excel, with which you would work more, only that it’s in a format not operable for accountants, but rather it’s something that shows what it read and how it interpreted it, if it’s the total, if it’s a description, if it’s an address. That doesn’t have much value, but yes I can show you an image that is clearer of, well, Now I show you bigger Good, this would be the image Obviously you’re not going to work with this image form It’s only the most visual of what the model is doing behind So for example here here for example it understood that this is the point of sale and the receipt number and it read it well as 0003 and all the invoice digits the issue date here you can see that it understood that it is the issue date as February 26, 2025 but well since it’s something very early it also has its failures for example here the cuit this it interpreted as the gross income identifier, not the gross income value, but the identifier that sometimes they put as the number, right?
+
+15:30 - Interviewee
+Yes.
+
+15:30 - Interviewee
+What happens is that in this case, gross income, if you are in multilateral agreement, the registration number is the cuit, it’s the same.
+
+15:42 - Axel
+But not necessarily. But not necessarily.
+
+15:43 - Axel
+Perfect.
+
+15:44 - Axel
+Good.
+
+15:44 - Axel
+A very clear case, for example, is here, that here it understands well that this is the invoice total, 707,436, but it has failures and also sometimes it interprets other things as the total. For example, it thinks that the subtotal, the net total, is also the total. It needs polishing, it needs changing things, I mean, it understands that this is, say, the subtotal label, But the value it interprets as the total.
+
+16:17 - Interviewee
+OK.
+
+16:18 - Axel
+But, well, the idea is that when it’s something more usable, something that you or other accountants can really use, is that this is interpreted as the subtotal, this as a tax, another tax, another tax, like that.
+
+16:35 - Interviewee
+And the total.
+
+16:36 - Axel
+Good. Obviously the model reads everything and what is not of interest it doesn’t consider, it classifies it as unnecessary data that doesn’t add value. That’s precisely why these questions I was asking you of well, what interests you, that if you are going to see of all this that is read, what is it that the model should give importance to when processing it. So well, I show you a second he showed me an example of how they use an account, how Subio uses it, how Tango uses it, that has like an Excel all neat per invoice with the fields, but here I show you how it is right. It lists the words, it tells you here I read invoice, here I read the one of point of sale with the receipt number, but well, it has its failures.
+
+18:03 - Interviewee
+Of course, but if you manage to order this in another way, I understand that it is super important to have, say, it is super useful, that’s what I meant. Yes, yes, yes, of course.
+
+18:20 - Axel
+Obviously the idea is not to have a single file per invoice, the idea would be to have one row per invoice.
+
+18:30 - Interviewee
+Of course, with each column being each thing that is needed.
+
+18:38 - Axel
+Exactly, yes, yes, yes. But well, this is a little example of what I’m aiming to do and based on that, already with an idea, I have some questions left to ask you based on, well, the product and, well, how you would see the usefulness, what you would require the system to do so that it is useful to you, right? Good, so the first question I have for you, I already show you with the options, would be, well, how would it occur to you that you would use the application? Whether as an app on the cell phone, as a web page, as a computer application...
+
+19:22 - Interviewee
+web page application
+
+19:27 - Axel
+No, on the computer because I have the invoice pdfs here on the computer. Digitize a physical invoice, for example, that you have to take a photo, you need to get the image. Do you usually do that by taking a photo with your cell phone? Do you scan it with a scanner? Don’t you do it?
+
+20:04 - Interviewee
+I take one, lately I don’t do it because the clients already send it to me in pdf, but if not I take a photo and then I download it as pdf.
+
+20:17 - Axel
+And if not, you take one with cell phone it would be, right?
+
+20:30 - Interviewee
+Yes.
+
+20:33 - Axel
+Good.
+
+20:34 - Axel
+Yes. Well, and the output. I mean, what you expect as file.
+
+20:45 - Interviewee
+Of product, an Excel. An Excel.
+
+20:49 - Axel
+Yes, yes, an Excel. Perfect. I mean, with CSV or another type of file no... I don’t handle it, I don’t use it.
+
+21:02 - Interviewee
+Good.
+
+21:03 - Axel
+Perfect.
+
+21:04 - Axel
+And your idea would be to work it by uploading one image at a time or would it be useful to be images of several invoices and process them all at once?
+
+21:18 - Interviewee
+And that would be good, that I mark a range of files and that it processes all of them for me, yes, more than one, several.
+
+21:30 - Axel
+Good, upload a range of images and process all. And that a single file comes out with all the invoices you passed it? Yes Then something else that is not so much functional but more like project performance The question comes more from whether you would prioritize speed, that is, that the model answers as soon as possible, or well precision? That is, that it be as accurate as possible to what is seen in the image. More accurate.
+
+22:21 - Interviewee
+The most accurate. Because I would put it to, I mark it and let the system take the time, but I would need the info to be valid, right?
+
+22:36 - Axel
+Good. I mean, you would sacrifice more time in exchange for...
+
+22:43 - Interviewee
+Yes, yes, that it has the information quality right.
+
+22:52 - Axel
+Perfect.
+
+22:53 - Axel
+And maybe as something more secondary of the system, would any other functionality occur to you that you would see useful for this project? That it be not only upload images and export it as an Excel file, there is what you would also find useful, that would be useful to you, that it includes in the system.
+
+23:20 - Interviewee
+And maybe, if I mark a range of invoices, then that it can make the accounting entry for me. That’s something else, right? Very specific for accountant. But it would be good, once I, you see, I told you that it depends on the concept, that it imputes it to an accounting account. So, then, once I tell it, well, process all these purchase invoices, that it makes me the Excel and throws me the purchases entry.
+
+23:53 - Axel
+OK. I mean, that it reads the product descriptions, understands which category it corresponds to. And divides it into the accounting accounts.
+
+24:03 - Interviewee
+Yes. I’m telling you what suits me the most, right?
+
+24:10 - Axel
+Yes, yes, yes, it’s perfect. I don’t know what the goal of this is, but well. And finally, based on what we were talking about, what showing, if there is anything else you would see interesting to add, that you would see that could be useful for this project. No, no, the entry, it’s what I told you before, that. Good. Perfect. Well, nothing, that would be That would be a bit then the interview, thank you for your time. No, please.
+
+25:33 - Interviewee
+Well, good luck with this.
+
+25:35 - Interviewee
+Later I want to see it.
+
+25:40 - Axel
+Already a lot of pressure. Let’s think it comes out.
+
+25:52 - Interviewee
+Yes, yes, it’s going to come out and it’s going to go well for you, Axel, I’m sure.
+
+25:54 - Axel
+Well, thank you very much. I’ll keep you posted, let’s see how the progress goes and I need some more information.
+
+26:03 - Interviewee
+From now on ask me. Perfect.
+
+26:06 - Axel
+Thank you very much again for taking the time for the interview.
+
+26:14 - Interviewee
+No, you’re welcome. Well, go ahead, we’ll talk later, yes? Go ahead. I send you a big kiss.
+
+26:22 - Axel
+Thanks.
+
+26:25 - Interviewee
+Bye, bye.
+
+26:30 - Axel
+Bye.

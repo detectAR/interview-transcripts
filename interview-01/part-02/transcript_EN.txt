@@ -1,0 +1,320 @@
+0:00 - Axel
+Well, now the next part of the interview is to show you a demo of what I’ve been working on, and show you what it does so far. Obviously it has no viability yet, it doesn’t have the use that accountants would give it, but it’s a starting point to go detecting the information from an invoice. So I’m going to share screen. So I take out the images. Better I close this. We’re going to use more. Good. So, here I have a web page. Now I check it again, but it’s a web page in which… Very simple, that is running here on my machine, it’s nothing else. To which you upload an image. Let’s go to the image of the invoice we saw a little while ago. It loads it here on the site. Now we’re going to see here loaded.
+
+1:03 - Axel
+I don’t know why it doesn’t…
+
+1:07 - Axel
+There it is.
+
+1:08 - Axel
+It took a while, but there it is. No, for now it’s only showing you a preview of the image of which Does it scan it somehow? Of course, and now me clicking here on Process Document, there the model will run and it will try to infer the information it read from the invoice. I think it’s a bit slower because I’m sharing we’re on a call, there aren’t many resources. There it generated for example, it’s not an Excel, it’s a homemade Excel format that shows what words it found and how it thinks it can classify them, but it’s understood a bit more with this image that I’m going to download here, once everything is generated it gives you the possibility to download the image, So basically what this does is read the text from the image and tries to identify it with what type of information it would be me in my case since I hadn’t had these meetings yet I tried to identify everything possible or what is going to be valuable and what I saw as not interesting I put it as no, it doesn’t interest me, it’s unnecessary so for example we can see here that it detected that this is the invoice type that is code C, the value of code 011 sorry, I think I didn’t clarify it to you, it’s important to know what type of document it is it can be an invoice or a credit note.
+
+3:19 - Interviewee
+This one here?
+
+3:21 - Axel
+Of course.
+
+3:21 - Interviewee
+Ok.
+
+3:21 - Interviewee
+It’s important because the credit note subtracts instead of adding, it’s like a discount, a return. Good, ok.
+
+3:34 - Axel
+Well, we see that it also fails a bit because for example here, maybe it’s not understood much, but it says issuer fiscal name or issuer commercial address, like it’s understanding what point of sale it could be or the seller’s name or the address, which obviously it isn’t. Here for example it detected that here it read cuit and understood that it’s like the cuit title, but here it preferred, it thought it was gross income here, that this cuit is gross income, no, it’s not that, or we can see here… Why do you say it’s gross income? No, no, it’s what the model interpreted, that’s why it has quite a few failures.
+
+4:19 - Interviewee
+Why do you say it interpreted that? Where do you see it say gross income?
+
+4:23 - Axel
+Ah, because here it says issuer gross income, everything is in English.
+
+4:27 - Interviewee
+English profits that?
+
+4:28 - Axel
+No, no, it’s how I identified it, I identified that gross income is gross income, because that’s how gross income is translated into English. But here I don’t know, for example, if it did the fiscal name right, here we see that it detected the title well and here the name, like anonymous company S.A. The commercial address the same, although well, here it interpreted as if it were the fiscal name, the business name, let’s say. But well, it’s a bit the idea of what would come to have its use. Here also that it detects, well, it detects wrong, it thinks it’s the payment method but the unit price fits well here it also has its problems that it thinks this is the invoice total I mean clearly it lacks training but well it’s like a start that someone oriented identifies things well just by explaining to it that it’s something else. Of course, here for example it detected well that this is the total but this it also thinks it’s the total and it wouldn’t make sense for the model to say there are two totals, it shouldn’t be like that. But well also here it detected well that this is the invoice CAE which can also be used for something, the CAE expiration date.
+
+5:51 - Interviewee
+Another thing that occurs to me, you couldn’t receive an invoice with a date later than this, for example, because it was already You won’t be able to receive this voucher, let’s say, or as an invoice.
+
+8:22 - Axel
+No, no, you were telling me then about the CAE that if it’s expired it means the voucher is not valid.
+
+8:33 - Interviewee
+Of course. Good. The system can help you to warn you, so it doesn’t slip through.
+
+8:41 - Interviewee
+Very good.
+
+8:45 - Axel
+Well, basically this would be the idea, obviously it wouldn’t look like this for an accountant But it’s to give an idea of what the model is detecting and how it’s interpreting it That although it still has quite a few failures, that it thinks things that are not as they are Some hits it has, but well, it requires improving the model training And well, it will take some practice time Exactly The idea is that, well, this is not the real use case, what we can show is a bit more similar to what it will end up being used for. It’s not the information how it will be exported for someone who is going to use this, but rather something technical, but now we can see how it would be shown like in an Excel, which is the most used format. Actually it’s not Excel, it’s TSV, but well, it’s a format that Excel reads, so Arca same format. Basically this is showing rows where it has the word it detected, how it thinks what type of information it corresponds to, the model’s confidence that it thinks this is so, and the text coordinates in the image. Obviously this is not of interest, but the idea is that it ends up passing that it puts, I don’t know, for example here that tells you that C is the invoice type, it tells you invoice type, and I don’t know below or on the side the value C that is the text it read.
+
+10:44 - Interviewee
+Anyway I’m now going to send you a purchase subledger that Subio issues for example so you can see what a purchase subledger is like.
+
+10:55 - Axel
+But well, a bit more this the idea of how the product will end up being used. Well, having seen this, I’ve shown a bit the case of how it would be used. I have here some questions to ask. So, well, since I already showed you a prototype, some questions now seeing a bit clearer what the use of the product would be like. The first one would be, well, how do you think you would use the application, if as a mobile app, if a web page, if a computer application, like Excel that is installed on the computer.
+
+11:52 - Interviewee
+Let’s see, my question is, how do you read the document, do you have to have the information digital I understand or not?
+
+11:59 - Axel
+It has to be, well that’s also another question that will be, if it has to be some digital format like an image, a pdf Yes, if I have the invoice in hand, no, I have to scan it first, right? Of course, some way, well that’s a question, we’ll go through that question which is, in what way do you usually digitize invoice images?
+
+12:26 - Interviewee
+more practical, I understand.
+
+12:27 - Axel
+It’s not just doing it, taking a photo with the cell phone, using scanner, a combination or another is taking a photo with the cell phone.
+
+12:37 - Interviewee
+Yes, I think it’s better.
+
+12:39 - Axel
+Good, therefore it will generally be an image format, I mean, it’s not pdf, generally a pdf is not used.
+
+12:48 - Interviewee
+Yes, some client may send it to me in pdf, It can be any variant, I may receive an Excel. No, if I receive an Excel it’s already processed, no.
+
+13:03 - Axel
+Let’s see, I’m thinking, it can be the invoice or it can be a photo of the invoice, basically. Like PDF image or an invoice image. Good. So, in that case, how perfect? How would you see that your use case of the application serves? An application? The cell phone?
+
+13:27 - Interviewee
+A web page? I think it would be good, let’s see, go thinking about it, that the phone can scan the physical voucher for me and that I can access it from the computer or from the phone. Can it be done or is it very complicated what I’m saying?
+
+13:47 - Axel
+Later I’ll see how I’m going to implement it but I’m more interested in how you would use it.
+
+13:55 - Interviewee
+The phone would be useful for me to scan vouchers but then process it on the computer.
+
+14:05 - Axel
+Good, scan the physical invoice with the cell phone and process on the computer. That doesn’t matter if it’s a web page or a computer application thinking in a concept I don’t know of security that the information passes if it’s web page that it’s passing through the internet preferably keep confidentiality but anyway today management systems are all in the cloud so it’s well encrypted so it doesn’t matter if it’s web page or application it’s the same. You have to upload an go to purchases on Whatsapp, that limit is obvious. Good. Currently the systems operate in the cloud. Information security is important. Good. Once the photo is already scanned, already processed by the model, what formats would you consider that you would use in the output?
+
+15:23 - Interviewee
+I think any of the first two, because I think the CSV can be asked by a management system to import through the format. For me Excel or CSV.
+
+15:39 - Axel
+That one you were telling me, for example, Xubio.
+
+15:43 - Interviewee
+And let’s see, Xubio, wait, I’m going to check, since we’re here.
+
+16:03 - Interviewee
+Actions allows me to import From what format? From Excel. That is, either from the Arca page or from Excel. This one in particular. And how does it export it? And it exports it in Excel, in TXT or in CSV. Good.
+
+16:47 - Axel
+And what you sent me Xubio interprets it, what you sent me by Whatsapp.
+
+16:55 - Interviewee
+To import to Xubio in Excel. Ah, then you say the purchase subledger that you send me and what it issues.
+
+17:01 - Interviewee
+What it issues.
+
+17:02 - Axel
+But the purchase subledger is with many invoices, that’s not with one invoice.
+
+17:06 - Interviewee
+Of course, exactly, with all the invoices of the month.
+
+17:08 - Axel
+All the invoices of the month. I mean, one row per invoice it would be.
+
+17:12 - Interviewee
+I would tell you that the CSV format also keep it in mind and I don’t know if txt too just in case.
+
+17:19 - Axel
+Good.
+
+17:20 - Axel
+In the case of user would you think of it as upload, do one image at a time or do you think more in the sense of I upload several images maybe of different invoices and that returns a single file.
+
+17:38 - Interviewee
+Yes, because what I need to issue is what I just sent you, single Excel, say with the information of all the vouchers.
+
+17:52 - Axel
+You would upload images of many invoices, not just one, and expect to receive an Excel or a CSV that groups all of them, not multiple files.
+
+18:11 - Interviewee
+No, they have to match the date in which I want to account for it. Because what can also happen, that I can receive an invoice from January when I’m settling the VAT for February, that can happen. But I would have to say, I want to consider all these invoices. One thing I don’t know if it can be done is, there are people who sometimes make mistakes, I’m in March, and I want to settle the February book because it’s always has expired. Sometimes they incorporate invoices from the current month that are useless. Maybe detecting that it’s an invoice later than the month I’m settling would be good. Earlier is fine, but later…
+
+18:54 - Axel
+That which decides the current month would be the issue date, what is looked at that month.
+
+19:00 - Interviewee
+Of course, yes, yes.
+
+19:01 - Interviewee
+No, the due date.
+
+19:04 - Interviewee
+Sorry, I mean, maybe somewhere it says what are you settling? the VAT for which month? I say February 25 month. Then the system already has to know that the invoices that I have to incorporate are from February or older, but not later.
+
+19:21 - Axel
+What you analyze to know if it’s before March is that the issue date is what you see.
+
+19:30 - Interviewee
+And the other thing is that they are not repeated, because sometimes they send you several times the same invoice, you can consider it several times. If some record remains that voucher, I already took it. I don’t know, I’m throwing you tips, you see as far as you can, that’s what a system generally does.
+
+19:52 - Axel
+I mean, detect that it’s not from the month that is being generated to the month in which it is being settled and that they are not repeated How do you detect that they are not repeated how do you realize? By the point of sale and the voucher number?
+
+20:11 - Interviewee
+That’s what identifies an invoice. And the cuit, say. Cuit, voucher number, point of sale. Because many people can have the same point of sale and voucher number, but the combination and another thing, systems generally have this discrimination, say that I’m settling VAT for February and an invoice from January comes to me and I didn’t take it in January VAT but I can take it in February, the system allows me to put an invoice with an issue date and a fiscal date I think, I would have to see well how to discriminate because you would have to put the issue date and the date on which you are accounting or processing it for VAT.
+
+21:07 - Axel
+And that date is the moment you are transferring it to the computer?
+
+21:13 - Interviewee
+Of course, or yes. Or actually it’s the settlement date. To put that you are in March and you are settling February VAT. You would have to put, I say, the first day month you are settling, first of February. It seems simpler to me like for…
+
+21:33 - Axel
+That can be January as it can be December last year, it doesn’t matter.
+
+21:38 - Interviewee
+A long time ago it can’t be.
+
+21:38 - Interviewee
+All move to first of February.
+
+21:46 - Interviewee
+Even if it was taken and there it would have to jump that it was taken.
+
+21:53 - Axel
+Of course.
+
+21:54 - Axel
+Then with that, well later, this is a bit more maybe technical but maybe you would be interested to know, you upload many images and you want a file back, would you mind if it’s fast? That is, that it returns the answer as soon as possible or that it’s more accurate, that is, it may take longer but return…
+
+22:30 - Axel
+Yes, no, no, accuracy, I prioritize accuracy.
+
+22:34 - Interviewee
+And there is a reason why…
+
+22:38 - Axel
+And because I can’t be wrong, the information has to be correct to settle the tax. It can’t be… That it’s correct for the future… For the processing that will be given to the information, right? Good, and well, I think you were already telling me in some cases, what other functionalities the application should have besides importing invoice images and exporting their information, or what you told me about feeding the accounting and being able to identify the purchased items with an accounting account to feed the information I use to prepare the balance sheet.
+
+23:31 - Interviewee
+Of course, I mean, being able to define what fields you want to obtain from the invoice would be. Of course, it interests me that you collect the description information to know what expense to relate it to. That purchase and that expense is related to an accounting account.
+
+23:55 - Axel
+Define what invoice information to recover depending on…
+
+24:00 - Interviewee
+Or the payment method that we had said to see financially where the resources come from or the due date to see when I have to pay each invoice.
+
+24:18 - Axel
+Good, you told me that, you told me check the CAE, the CAE due date, right? Check the CAE and the CAE due date.
+
+24:33 - Axel
+How would that be?
+
+24:35 - Axel
+That at the moment of passing it through the system that when you are passing it through the system it’s not after the due date?
+
+24:47 - Interviewee
+Yes, of the date I’m settling the tax. Or maybe I process it two months later, but at the time it was valid.
+
+24:56 - Axel
+The settlement date. I mean, that should be defined by whoever does it, what the settlement date is.
+
+25:03 - Interviewee
+Of course, I’m going to settle February VAT, then that voucher shouldn’t be, sorry, that the invoice issue date is not later than the CAE due date. For example, you saw that there was one that said February 18, on February 19 I couldn’t issue with that CAE.
+
+25:39 - Axel
+Issue date is not later than the CAE due date, ok. That, you also said check that the invoices are not repeated, that is known by, identified by seller’s cuit Point of sale and voucher number. Point of sale and voucher number. Good. I don’t know if you told me anything else. The financial part, let’s see.
+
+26:16 - Interviewee
+Second due date, in case I need to know what due date I have for each payment. If they don’t pay me the first or the second.
+
+26:30 - Axel
+Second is like there can be thirds, right?
+
+26:34 - Interviewee
+There can be several due dates. No, generally not.
+
+26:40 - Axel
+Generally they have only one, and if not they have two. More than two I don’t think. Generally only one, but there could be a second. No. There is third. Good, I think I’m…
+
+26:58 - Interviewee
+The day after, how it was paid, if it’s by automatic debit or not, and if it’s by debit card, well, it’s very eventual that information, it’s not… Let’s see, for settling taxes it’s useless to me, but well, they are other alternatives that can be given, of reading the invoice, right? Other uses. Not all say how it was paid, nor how it will be paid. Some. That’s why I tell you, take it with a grain of salt. Don’t worry about this. Yes, yes.
+
+27:34 - Axel
+But I understand that it would be good the possibility of telling it, look, all this information, for this case that I want to run it, I just want to run it to know, well, what I usually use you, which is total, subtotal, taxes, cuit, point of sale and voucher number. Date and it may be that in other cases it’s no, but now I want to make a purchase register so now I want to do the description and the subtotal of each item. Well, perfect and finally it would be if there is anything you would like to comment or add based on what we were talking about or showing that you would consider that may be interesting or important?
+
+28:25 - Interviewee
+No, I think we talked about everything, I think yes, we considered everything. There I sent you a purchase subledger model from Subio that is very simple, maybe new ones will arise, I don’t know, I’m going to think about it, if something else comes up that I want to tell you I’ll add it, but for now no.
+
+28:47 - Axel
+The purchase subledger is when detecting the concepts, it’s not the one you generally use.
+
+28:53 - Interviewee
+No, no, it’s the one I use to settle taxes, look, it’s a detail, a list that has as I was telling you date, invoice type, voucher number, business name, cuit, net at 21, net at 27, the VAT of each one, what withholding there is and total, and that per line. Ah and I have another one that I can also send you from Tango, the Tango system. The one I sent you before was from Subio, I can send you one from Tango. So you have options and see a little how they are, right?
+
+29:31 - Axel
+Yes.
+
+29:31 - Axel
+Two models from Xubio from Purchases, the one used to settle taxes, each line is a different invoice, Subio models.
+
+29:41 - Interviewee
+And look, the Purchases from Tango I can send you in Excel or in Word.
+
+29:48 - Axel
+It’s also similar to TXT.
+
+29:50 - Interviewee
+I’ll send it to you here, so you can see it. The Excel and the Word, the last two Word and Excel are from the same period, from the same client, so you can compare them.
+
+30:06 - Interviewee
+Ask me any questions.
+
+30:08 - Axel
+How but in its last?
+
+30:10 - Interviewee
+I sent you an Excel from Xubio and then I sent you the same subledger in Word and in Excel from Tango.
+
+30:20 - Axel
+They are two different systems, the same information.
+
+30:24 - Interviewee
+One is a Xubio client and another is a Tango client that sends it to me in Word and in Excel. What Tango spits out would be.
+
+30:37 - Interviewee
+The purchase subledger.
+
+30:38 - Axel
+Good.
+
+30:39 - Interviewee
+but more or less the information is going to be the same, similar, with another name. It’s interesting that you look at it so you know what it is that I’m expecting, what type of report I expect.
+
+30:50 - Axel
+Of course, how you want the output to come out, I mean, not like this Excel, you want it to be like it comes out in Subio or in…
+
+30:57 - Interviewee
+Of course, how it serves me to be able to process it.
+
+31:00 - Axel
+Of course, for example, like this as text no, it would rather be that the text has to be…
+
+31:06 - Interviewee
+I even tell you, that you could add, until today I don’t know how much longer it will last. Companies have accounting books, so these subledgers, for example the purchases one, I have to copy it into a book, those big red books, it has to serve me to copy it into a book with that format. Until today, from what I understand, it’s the same, the book is still copied. So not only do I need it to settle the tax, but I also need it and a printed record remains of what I used to settle the tax. It’s like a requirement of the companies.
+
+31:47 - Axel
+Physical books, ok.
+
+31:48 - Interviewee
+Until today that is done.
+
+31:52 - Axel
+Of companies in Argentina. That is like once the settled month ends… You don’t have to go copy the book, there is the sales book, the purchases book, then there are other books Perfect. Well, this lasted quite a bit more than half an hour. Yes, I was reading things, but I thought it was good, right? Yes, to know what is most important of an invoice, Well, so I’m going to stop the recording of this. Better share. And well, I hope the AI helps me take notes and with the recording I have saved. Did you already stop the recording? I’m going to finish.
+
+33:04 - Interviewee
+Very good.

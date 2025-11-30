@@ -1,0 +1,320 @@
+0:00 - Axel
+Bueno, ahora la siguiente parte de la entrevista es mostrarte una demo de lo que estuve trabajando, y mostrarte lo que hace hasta ahora. Obviamente no tiene viabilidad, no tiene el uso que le darían los contadores, pero es un punto a pie como para ir detectando la información de una factura. Entonces voy a compartir pantalla. Entonces saco las imágenes. Mejor voy a cerrar esto. Vamos a usar más. Bien. Entonces, acá tengo una página web. Ahora lo vuelvo a chequear, pero es una página web en la que... Muy sencillita, que me está corriendo acá mi máquina, no es otra cosa. A la que vos le subís una imagen. Vamos a la imagen de la FIB que vimos hace un rato. Lo carga acá en el sitio. Ahora vamos a ver acá cargado.
+
+1:03 - Axel
+No sé por qué no...
+
+1:07 - Axel
+Ahí está.
+
+1:08 - Axel
+Le costó, pero ahí está. No, por ahora solo te está mostrando una vista previa de la imagen de la que ¿Eso como que lo escanea? Claro, y ahora yo tocando acá en Process Document, ahí va a correr el modelo y va a intentar inferir la información que leyó de la factura. Creo que está un poco más lento porque le estoy compartiendo estamos en llamada, no hay mucho recurso. Ahí generó por ejemplo, no es un Excel, es un formato caseta Excel que muestra qué palabras encontró y cómo cree que las puede clasificar, pero que se antende un poco más con esta imagen que voy a descargar acá, una vez que se generó todo te da la posibilidad de descargar la imagen, Entonces básicamente lo que hace esto es leer el texto de la imagen e intenta identificarlo con qué tipo de información sería yo en mi caso como aún no tuve estas reuniones yo intenté identificar todo lo posible o lo que va a ser de valor y lo que veía como que no era interesante le ponía como que no, no me interesa, es innecesario entonces por ejemplo podemos ver acá que detectó que esto es el tipo de factura que es el código C, el valor del código 011 perdón, me parece que no te lo aclaré, es importante saber qué tipo de documento es puede ser una factura o una nota de crédito.
+
+3:19 - Entrevistada
+¿Esto de acá?
+
+3:21 - Axel
+Claro.
+
+3:21 - Entrevistada
+Ok.
+
+3:21 - Entrevistada
+Es importante porque la nota de crédito resta en vez de sumar, es como un descuento, una devolución. Bien, ok.
+
+3:34 - Axel
+Bueno, vemos que también un poco falla porque por ejemplo acá, tal vez no se entiende mucho, pero dice issuer fiscal name o issuer commercial address, como que está entendiendo qué punto de venta puede ser o el nombre del vendedor o la dirección, que obviamente no es. Acá por ejemplo detectó que aquí leyó quit y entendió que es como el título del quit, pero acá prefió, pensó que era el ingreso bruto acá, que este quit es el ingreso bruto, no, no es eso, o podemos ver acá... ¿Por qué decís que es ingresos brutos? No, no, es lo que interpretó el modelo, por eso tiene bastante fallo.
+
+4:19 - Entrevistada
+¿Por qué decís que interpretó eso? ¿En dónde ves que diga ingresos brutos?
+
+4:23 - Axel
+Ah, porque acá dice issuer gross income, está todo en inglés.
+
+4:27 - Entrevistada
+¿Inglés ganancias eso?
+
+4:28 - Axel
+No, no, es como lo identifiqué yo, yo identifiqué que gross income es los ingresos brutos, porque así es como se traduce al inglés ingresos brutos. Pero acá no sé, por ejemplo, si lo hizo bien el nombre fiscal, acá vemos que detectó bien el título y acá el nombre, como empresa anónima S.A. El domicilio comercial lo mismo, aunque bueno, acá interpretó como que es el nombre fiscal, el nombre de la razón social, digamos. Pero bueno, es un poco la idea de lo que vendría a tener su uso. Acá también que detecta, bueno, detecta mal, cree que es el método de pago pero cabe el precio unitario bueno acá tiene sus problemas también de que cree que esto es el total de la factura o sea claramente le falta entrenamiento pero bueno es como un inicio de que alguien orientado identifica las cosas bien solamente de explicarle que es otra cosa. Claro, acá por ejemplo detectó bien que esto es el total pero esto también lo cree como que es el total y no tendría sentido que el modelo diga que hay dos totales, no debería ser así. Pero bueno también acá detecto bien que este es el CAE de la factura que también puede servir para algo, la fecha de expiración del CAE.
+
+5:51 - Entrevistada
+Una otra cosa que se me ocurre, vos no podrías recibir una factura con una fecha posterior a esta, por ejemplo, porque ya estaba No podré recibir este comprobante, digamos, o como una factura.
+
+8:22 - Axel
+No, no, me comentabas entonces lo del CAE que si está vencido quiere decir que el comprobante no es válido.
+
+8:33 - Entrevistada
+Claro. Bien. Te puede ayudar el sistema como para avisártelo, para que no se te pase.
+
+8:41 - Entrevistada
+Muy bueno.
+
+8:45 - Axel
+Bueno, básicamente esta sería la idea, obviamente no se vería así para un contador Pero es como para dar una noción de qué es lo que está detectando el modelo y cómo lo está interpretando Que si bien tiene bastantes fallos todavía, que cree cosas que no son como son Algunos aciertos tiene, pero bueno, requiere mejorar el entrenamiento del modelo Y bueno, va a llevar un tiempo de práctica Exactamente La idea es que, bueno, este no es el verdadero caso de uso, lo que sí podemos mostrar es un poco más parecido a lo que va a terminar siendo usado. No es la información cómo se va a exportar para alguien que va a usar esto, sino más bien algo técnico, pero ahora podemos ver cómo se mostraría como en un Excel, que es como el formato más utilizado. En realidad no es Excel, es TSV, pero bueno, es un formato que Excel lee, entonces Arca en mismo formato. Básicamente esto lo que está mostrando filas donde tiene la palabra que detectó, cómo cree que a qué tipo de información corresponde, la seguridad del modelo con que cree que esto es así, y las coordenadas del texto en la imagen. Obviamente esto no es de interés, pero la idea es que termine pasando que te ponga, no sé, por ejemplo acá que te dice que C es el tipo de la factura, te diga tipo de factura, y no sé abajo o el costado el valor C que es el texto que leyó.
+
+10:44 - Entrevistada
+Igualmente yo ahora te voy a hacer llegar un subdiario compras que emite Subio por ejemplo para que veas cómo es un subdiario compras.
+
+10:55 - Axel
+Pero bueno, un poco más esto la idea de cómo va a terminar siendo usado el producto. Bueno, visto esto, he mostrado un poco el caso de cómo se utilizaría. Tengo acá unas preguntas para hacer. Entonces, bueno, dado que ya te mostré un prototipo, algunas preguntas ahora viendo bien un poco más con claridad que es cómo sería el uso del producto. La primera de ellas sería, bueno, cómo crees que utilizaría la aplicación, si como una aplicación móvil, si una página web, si una aplicación de la computadora, como si fuera Excel que está instalada en la computadora.
+
+11:52 - Entrevistada
+A ver, mi pregunta es, vos cómo lees el documento, tenés que tener la información digital entiendo o no?
+
+11:59 - Axel
+Tiene que ser, bueno esa también es otra pregunta que va a ser, si tiene que ser algún formato digital como una imagen, un pdf Si, si tengo la factura en mano, no, tengo que escanearla primero, no? Claro, alguna manera, bueno esa es una pregunta, seguiremos pasando por esa pregunta que es, de qué forma soles digitalizar las imágenes de una factura?
+
+12:26 - Entrevistada
+más práctico, entiendo.
+
+12:27 - Axel
+No es solo hacerlo, sacar una foto con el celular, usar escáner, una combinación u otra es sacar una foto con el celular.
+
+12:37 - Entrevistada
+Sí, me parece mejor.
+
+12:39 - Axel
+Bien, por lo tanto generalmente va a ser un formato de imagen, o sea, no es pdf, generalmente no se usa un pdf.
+
+12:48 - Entrevistada
+Sí, puede ser que algún cliente me lo mande en pdf, Puede ser cualquier variante, puede ser que reciba un Excel. No, si recibe un Excel ya está procesado, no.
+
+13:03 - Axel
+A ver, estoy pensando, puede ser la factura o puede ser una foto de la factura, básicamente. Como imagen PDF o una imagen de la factura. Bien. Entonces, en ese caso, ¿cómo perfecto? ¿Cómo verías que sirve tu uso de caso de la aplicación? ¿Una aplicación? ¿El celular?
+
+13:27 - Entrevistada
+¿Una página web? Me parece que estaría bueno, a ver, ir pensándolo, que el teléfono me pueda escanear el comprobante físico y que yo pueda accederlo desde la computadora o desde el teléfono. ¿Se puede o es muy complicado lo que estoy diciendo?
+
+13:47 - Axel
+Después veo cómo voy a implementar pero me interesa más cómo lo utilizarías vos.
+
+13:55 - Entrevistada
+Me serviría el teléfono para escanear comprobantes pero después procesarlo en la comp.
+
+14:05 - Axel
+Bien, escanear la factura física con el celular y procesar en la computadora. Eso no importa si es una página web o una aplicación de la computadora pensando en un concepto no sé de seguridad de que la información pase si es página web que está pasando por el internet preferible mantener la confidencialidad pero igual hoy los sistemas de gestión son todos en la nube con lo cual está bien encriptado entonces no importa si es página web o aplicación de la da igual. Hay que subir un ir a compras al Whatsapp, ese limite es obvio. Bueno. Actualmente los sistemas operan en la nube. Es importante la seguridad de la información. Bueno. Una vez que ya se escaneó la foto, ya se procesó por el modelo, ¿qué formatos considerarías que utilizarías en la salida?
+
+15:23 - Entrevistada
+Me parece cualquiera de los dos primeros, porque creo que el SCB te lo puede pedir un sistema de gestión para importar a través del formato. Para mí Excel o CSV.
+
+15:39 - Axel
+Ese que me comentabas, por ejemplo, Xubio.
+
+15:43 - Entrevistada
+Y a ver, Xubio, esperame, voy a fijar, ya que estamos acá.
+
+16:03 - Entrevistada
+Acciones me permite importar ¿Desde qué formato? Desde Excel. O sea, ya sea de la página de Arca o de Excel. Este en particular. ¿Y cómo lo exporta? Y lo exporta en Excel, en TXT o en CSV. Bien.
+
+16:47 - Axel
+Y vos lo que me pasaste es lo interpreta Xubio, lo que me pasaste por Whatsapp.
+
+16:55 - Entrevistada
+Para importar a Xubio en Excel. Ah, después decís el subdiario de compras que te mandes y lo que emite.
+
+17:01 - Entrevistada
+Lo que emite.
+
+17:02 - Axel
+Pero el subdiario de compras es con muchas facturas, eso no es con una factura.
+
+17:06 - Entrevistada
+Claro, exacto, con todas las facturas del mes.
+
+17:08 - Axel
+Todas las facturas del mes. O sea, una fila por factura sería.
+
+17:12 - Entrevistada
+Yo te diría que el formato CSV también lo tengas en cuentas y no sé si txt también por las dudas.
+
+17:19 - Axel
+Bien.
+
+17:20 - Axel
+En el caso de user lo pensarías como subir, hacer de una imagen a la vez o pensás más en el sentido de subo varias imágenes quizás de diferentes facturas y que eso devuelva un único archivo.
+
+17:38 - Entrevistada
+Sí, porque lo que yo necesito emitir es lo que te mandé ahora, único Excel, ponele con la información de todos los comprobantes.
+
+17:52 - Axel
+Subirías imágenes de muchas facturas, no solo una, y espera recibir un Excel o un CCB que agrupe todas ellas, no múltiples archivos.
+
+18:11 - Entrevistada
+No, tienen que coincidir en la fecha en que yo lo quiero contabilizar. Porque qué puede pasar también, que pueda recibir una factura de enero cuando estoy liquidando el IVA de febrero, eso puede pasar. Pero yo tendría que decir, yo quiero considerar todas estas facturas. Una cosa que no sé si se puede hacer es, hay gente que a veces se equivoca, yo estoy en el mes de marzo, y quiero liquidar el libre de febrero porque siempre me he vencido. A veces te incorporan facturas del mes en curso que no sirve. Capaz que detectar que sea una factura posterior al mes que estoy liquidando estaría bueno. Anterior no pasa nada, pero posterior...
+
+18:54 - Axel
+Eso que decide el mes actual sería la fecha de emisión, lo que se mira en ese mes.
+
+19:00 - Entrevistada
+Claro, sí, sí.
+
+19:01 - Entrevistada
+No, la fecha de vencimiento.
+
+19:04 - Entrevistada
+Perdón, digo, capaz que en el algún lugar diga ¿qué estás liquidando? ¿el IVA de qué mes? Yo digo el mes de febrero del 25. Entonces el sistema ya tiene que saber que las facturas que yo tengo que incorporar son de febrero o más viejas, pero no posteriores.
+
+19:21 - Axel
+Lo que vos analizas para saber si es anterior a marzo es que la fecha de emisión sea lo que ves.
+
+19:30 - Entrevistada
+Y lo otro es que no estén repetidas, porque a veces que te mandan varias es en la misma factura, vos la podés considerar varias veces. Si queda algún registro en que sea comprobante, ya lo tomé. No sé, yo te estoy tirando tips, vos fijate en la medida que puedas, eso es lo que hace un sistema en general.
+
+19:52 - Axel
+O sea, detecta que no sea del mes que se está generando al mes en que se está liquidando y que no se repitan esos ¿Cómo se detecta que no sean repetidas como se dan cuenta? ¿Por el punto de venta y el número de comprobante?
+
+20:11 - Entrevistada
+Eso es lo que identifica una factura. Y el quit, ponele. Quit, número de comprobante, punto de venta. Porque muchas personas pueden tener el mismo punto de venta y número de comprobante, pero la combinación y otra cosa, los sistemas en general tienen esta discriminación, ponele que yo estoy liquidando el IVA de febrero y me acerca una factura de enero y yo no la tomé en el IVA de enero pero la puedo tomar en febrero, el sistema me permite poner una factura de una fecha de emisión y una fecha fiscal creo, tendría que ver bien como para discriminar porque vos tendrías que poner la fecha de emisión y la fecha en que lo estás contabilizando o procesando para el IVA.
+
+21:07 - Axel
+¿Y esa fecha es el momento en que lo estás pasando a la computadora?
+
+21:13 - Entrevistada
+Claro, o sí. O en realidad es la fecha de liquidación. Por ponerle que estás en marzo y estás liquidando el IVA de febrero. Tendrías que ponerle, digo yo, el primer día mes en que estás liquidando, primero de febrero. Me parece más sencillo como para...
+
+21:33 - Axel
+Eso puede ser enero como puede ser diciembre del año pasado, no importa.
+
+21:38 - Entrevistada
+Mucho tiempo atrás no se puede.
+
+21:42 - Entrevistada
+Todas se mueven al primero de febrero.
+
+21:46 - Entrevistada
+Incluso que se haya tomado y ahí tendría que saltar que se la tomé.
+
+21:53 - Axel
+Claro.
+
+21:54 - Axel
+Entonces con eso, bueno después, este es un poco más quizás técnico pero capaz te interesaría saber, vos subís muchas imágenes y querés que te vuelva un archivo, ¿te importaría que sea rápido? Es decir, que le vuelva posible la respuesta o que sea más preciso, es decir, que puede que lleve más tiempo pero devuelva...
+
+22:30 - Axel
+Sí, no, no, la precisión, priorizo la precisión.
+
+22:34 - Entrevistada
+Y eso hay una razón de por qué...
+
+22:38 - Axel
+Y porque no me puedo equivocar, tiene que estar bien la información para liquidar el impuesto. No puede ser... Que sea correcta para los futuros... Para el procesamiento que le va a dar a la información, ¿no? Bien, y bueno, esto creo que igual ya me estuviste comentando en algunos casos, es qué otras funcionalidades debería tener la aplicación además de importar imágenes de facturas y exportar su información, o lo que me decía de alimentar la contabilidad y poder identificar los ítems comprados con una cuenta contable para alimentar la información que utilizo para armar el balance.
+
+23:31 - Entrevistada
+Claro, o sea, poder definir qué campos querés obtener de la factura sería. Claro, es que me interesa que vos recolectes la información de la descripción para saber a qué gasto lo relacionas. Esa compra y ese gasto está relacionado con una cuenta contable.
+
+23:55 - Axel
+Definir qué información de la factura recuperar dependiendo...
+
+24:00 - Entrevistada
+O el forma de pago que habíamos dicho para ver que financieramente de dónde salen los recursos o la fecha de vencimiento para ver cuándo tengo que pagar cada factura.
+
+24:18 - Axel
+Bien, me dijiste eso, me dijiste chequear el CAE, la fecha de vencimiento del CAE, ¿no? Chequear el CAE y la fecha de vencimiento del CAE.
+
+24:33 - Axel
+¿Eso cómo sería?
+
+24:35 - Axel
+¿Que al momento de pasarlo por el sistema que cuando lo estás pasando por el sistema no sea después de la fecha de vencimiento?
+
+24:47 - Entrevistada
+Sí, de la fecha en que estoy liquidando el impuesto. O capaz que yo lo proceso dos meses después, pero en su momento estaba vigente.
+
+24:56 - Axel
+La fecha de liquidación. O sea, eso debería ser definido por quien lo haga, cuál es la fecha de liquidación.
+
+25:03 - Entrevistada
+Claro, yo voy a liquidar el IVA de febrero, entonces ese comprobado no tendría que ser, perdón, que la fecha de emisión no sea posterior a la fecha, eso, que la fecha de emisión del comprobante no sea posterior a la fecha de vencimiento del CAE. Por ejemplo, viste que había uno que decía el 18 de febrero, yo el 19 de febrero no podría emitir con ese CAE.
+
+25:39 - Axel
+Fecha de emisión no sea posterior a la fecha de vencimiento del CAE, ok. Eso, también dijiste chequear que las facturas no sean repetidas, que eso se sabe por, identificadas por quit del vendedor Punto de venta y número de comprobante. Punto de venta y número de comprobante. Bien. No sé si algo más me dijiste. La parte financiera, a ver.
+
+26:16 - Entrevistada
+Segundo vencimiento, por si necesito saber qué vencimiento tengo para cada pago. Si no me pagan el primero o en el segundo.
+
+26:30 - Axel
+Segundo es como pueden haber terceros, ¿no?
+
+26:34 - Entrevistada
+Pueden haber varias fechas de vencimiento. No, en general no.
+
+26:40 - Axel
+En general tienen uno solo, y si no tienen dos. Más de dos no creo. En general solo uno, pero podría haber un segundo. No. Hay tercero. Bien, creo que estoy...
+
+26:58 - Entrevistada
+El día pasado, cómo se pagó, si está por débito automático o no, y si está por débito tarjeta, bueno, es muy eventual esa información, no es... A ver, para liquidar impuestos no me sirve para nada, pero bueno, son otras alternativas que se le puede dar, de leer la factura, ¿no? Otros usos. Tampoco no todos dicen cómo se pagó, ni cómo se va a pagar. Algunas. Por eso te digo, tomalo con pinzas. No te preocupes por esto. Sí, sí.
+
+27:34 - Axel
+Pero entiendo que estaría buena la posibilidad de decirle, mirá, toda esta información, para este caso que quiero correrlo, solo quiero correrlo para saber, bueno, lo que suelo usar vos, que es total, subtotal, impuestos, quit, punto de venta y número comprobado. Fecha y puede ser que en otros casos sea no, pero ahora quiero hacer un registro de compras entonces ahora quiero hacer la descripción y el subtotal de cada ítem. Bueno, perfecto y ya para finalizar sería si hay algo que te gustaría comentar o agregar en base a lo que estuvimos hablando o mostrando que considerarías que puede ser interesante o importante?
+
+28:25 - Entrevistada
+No, creo que lo hablamos todos, creo que sí, lo consideramos todos. Yo ahí te mandé un modelo de subdiario de compras de subio que es muy sencillo, quizás van a surgir nuevas, no sé, yo lo voy a pensar, si me surge algo más que te quiera decir te lo agrego, pero en principio no.
+
+28:47 - Axel
+El subdiario de compras es cuando detectar los conceptos, no es el que usas generalmente.
+
+28:53 - Entrevistada
+No, no, es el que uso para liquidar impuestos, fíjate, es un detalle, un listado que tiene como te decía fecha, tipo de factura, número de comprobante, razón social, quit, neto al 21, neto al 27, el IVA de cada uno, qué percepción hay y total, y eso por renglón. Ah y tengo otro que te puedo mandar también de Tango, el sistema Tango. El que te mandé antes era de Subio, te puedo mandar uno de Tango. Para que tengas opciones y veas un poquito cómo son, ¿no?
+
+29:31 - Axel
+Sí.
+
+29:31 - Axel
+Dos modelos del Xubio del Compras, el que se usa para liquidar impuestos, cada renglón es una factura distinta, modelos de Subio.
+
+29:41 - Entrevistada
+Y mira, el Compras por de Tango te lo puede mandar en Excel o en Word.
+
+29:48 - Axel
+También es parecido a TXT.
+
+29:50 - Entrevistada
+Te lo mando por acá, así lo ves. El Excel y el Word, los dos últimos Word y Excel son del mismo periodo, del mismo cliente, para que lo puedas comparar.
+
+30:06 - Entrevistada
+Me preguntás cualquier duda.
+
+30:08 - Axel
+¿Cómo pero en su último?
+
+30:10 - Entrevistada
+te mandé un Excel de Xubio y después te mandé el mismo subdiario en Word y en Excel de Tango.
+
+30:20 - Axel
+Están dos sistemas distintos, la misma información.
+
+30:24 - Entrevistada
+Uno es un cliente de Xubio y otro es un cliente de Tango que me lo manda en Word y en Excel. Lo que escupe Tango sería.
+
+30:37 - Entrevistada
+El subdiario compras.
+
+30:38 - Axel
+Bien.
+
+30:39 - Entrevistada
+pero más o menos la información va a ser la misma, parecida, con otro nombre. Es interesante que lo mire para que sepas qué es lo que yo estoy esperando, qué tipo de informe espero.
+
+30:50 - Axel
+Claro, cómo querés que salga la salida, o sea, no es como este Excel, querés que sea como sale en su bio o en...
+
+30:57 - Entrevistada
+Claro, cómo me serve a mí para poder procesarlo.
+
+31:00 - Axel
+Claro, por ejemplo, así como un texto así no, sería más bien que el texto tiene que estar...
+
+31:06 - Entrevistada
+Incluso te digo, eso te podría agregar, hasta el día de hoy no sé cuánto tiempo más va a durar. Las sociedades tienen libros contables, entonces estos subdiarios, por ejemplo el de compras, lo tengo que copiar en un libro, esos libros grandotes rojos, me tiene que servir para copiarlo en un libro con ese formato. Hasta hoy, por lo que yo tengo entendido, es igual, se sigue copiando el libro. Entonces no solamente lo necesito para liquidar el impuesto, sino que también lo necesito y queda un registro impreso de lo que yo utilicé para liquidar el impuesto. Es como un requerimiento de las sociedades.
+
+31:47 - Axel
+Libros físicos, ok.
+
+31:48 - Entrevistada
+Hasta el día de hoy se hace eso.
+
+31:52 - Axel
+De las sociedades en Argentina. Que es como una vez que termina el mes liquidado... No tenés que ir a copiar el libro, está el libro de ventas, el libro de compras, después hay otros libros Perfecto. Bueno, eso duró bastante más que media hora. Sí, estuve leyendo cosas, pero me pensé que estuvo bueno, ¿no? Sí, para saber qué es lo más importante de una factura, Bueno, así que voy a cortar la grabación de esto. Mejor compartir. Y bueno, espero que la AI me ayude a tomar notas y con la grabación que tengo guardada. ¿Ya cortaste la grabación? Voy a terminar.
+
+33:04 - Entrevistada
+Muy bien.
